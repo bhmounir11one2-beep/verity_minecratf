@@ -45,7 +45,7 @@
       "UnityInterstitialAd": "InterstitialAd",
       "UnityInterstitialSP": "InterstitialAd",
       "UnityRewardAd": "rewardedVideo",
-      "PrivacyURL": "https://sites.google.com/view/essota-policy",
+      "PrivacyURL": "https://sites.google.com/view/privacydontcry/home?pli=1&authuser=0",
       "OnesignalID": "xx-xxx-xxx-xxx-xxx",
       "BrowserURL": "https://github.com/saidmotya"
     },
@@ -1204,28 +1204,22 @@
     "status": true,
     "apps": [
       {
-        "name": "Car Mod for Minecraft",
-        "packageName": "com.GamesCraftMods.MobsMods",
-        "icon": "https://play-lh.googleusercontent.com/0V8Dr6voFc7ijMQBAdp9Mh_j9aUByXONO2iiogQMVCpOV7SVkHEF_SHQo6PsqKCBctUJ",
+        "name": "jj & Mikey Skins Minecraft PE",
+        "packageName": "com.jjandmikey.skins.mincraft",
+        "icon": "https://play-lh.googleusercontent.com/d_Zq7unyJ3XNZ46DARmzeFThdpbI9Ip0qMZbntDJtGkHziYoIh6BZFvxMMpYrlVPqlJBW2WH7ijbR4N_gXbOHA=w480-h960-rw",
         "download": "+500 K"
       },
       {
-        "name": "Minecraft City Maps Mods",
-        "packageName": "com.GamesCraftMods.Morph",
-        "icon": "https://play-lh.googleusercontent.com/HSrzYWZDYDi5HC2NWfMjYQkXabFNMqOnTuh3TLNsMgCqSOr_wwZuRPqN_Yp7VMaakxM",
-        "download": "+100 K"
+        "name": "Falsity Mod For Minecraft",
+        "packageName": "com.falsity.modfor.mincraft",
+        "icon": "https://play-lh.googleusercontent.com/KS4Z_FY6IRHs0mxO32PS2ZfF2p4br10cbsMgO1f-BDeRdjChFmUbutVu1q7EwHDCO6aimsL-6r5vqdO6ZTIXOnw=w480-h960-rw",
+        "download": "+5 K"
       },
       {
-        "name": "Minecraft RTX Shaders",
-        "packageName": "com.GamesCraftMods.RTX.Shaders",
-        "icon": "https://play-lh.googleusercontent.com/3m8ilNd304hBxxua5L00jv2q1Fijx41DumvTO2eOANecTQt_9S8VfyDHnSAvazEyIjEG=w240-h480",
+        "name": "Jenny Mods For MCPE",
+        "packageName": "com.jenny.modfor.mincraft",
+        "icon": "https://play-lh.googleusercontent.com/g6eyX5Yk55x8ijkJXlTXC5egnlJWH9Nh46k6vn4jrlT0jO7d9kMWA2E9zDYT669Z5r-c4E0NvQIW_7ArWmND=w480-h960-rw",
         "download": "+1 Million"
-      },
-      {
-        "name": "Realistic Shaders",
-        "packageName": "com.GamesCraftMods.Shaders",
-        "icon": "https://play-lh.googleusercontent.com/_hG19RBaX5GvRTw56hm-YBMtGcxxBUyvuc91QChGRanVoD8_pzEu-aqf446tLTUp2VU",
-        "download": "+100 K"
       }
     ]
   }
