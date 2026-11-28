@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "niche": "horror",
   "ShowAds": true,
-  "networkAd": "admob",
+  "networkAd": "appodeal",
   "splash": {
     "title": "gilla Horror scary",
     "imageUrl": "https://example.com/assets/splash.png",
