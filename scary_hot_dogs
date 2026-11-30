@@ -27,10 +27,10 @@
     },
     "admob": {
       "appId": "ca-app-pub-8431582746889539~4290735733",
-      "appOpenId": "ca-app-pub-8431582746889539/8024473328",
+      "appOpenId": "ca-app-pub-5977579612228950/7903236160",
       "bannerLeftId": "ca-app-pub-5977579612228950/6186829818",
       "bannerRightId": "ca-app-pub-5977579612228950/3893060153",
-      "interstitialId": "ca-app-pub-8431582746889539/1650636662",
+      "interstitialId": "ca-app-pub-5977579612228950/9963644480",
       "rewardedId": "ca-app-pub-8431582746889539/6474045941"
     },
     "interstitial": {
