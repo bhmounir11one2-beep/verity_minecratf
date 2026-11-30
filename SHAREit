@@ -1,0 +1,79 @@
+{
+  "ShowAds": true,
+  "networkAd": "admob",
+  "forceOpenAd": true,
+  "appOpenOnResume": true,
+  "privacyPolicyUrl": "www.google.com/privacy.test",
+
+  "splash": { "appOpenWaitMs": 10000 },
+
+  "ads": {
+    "admob": {
+      "appId": "ca-app-pub-3940256099942544~3347511713",
+      "appOpenId": "ca-app-pub-3940256099942544/9257395921",
+      "bannerId": "ca-app-pub-3940256099942544/9214589741",
+      "mrecId": "ca-app-pub-3940256099942544/6300978111",
+      "interstitialId": "ca-app-pub-3940256099942544/1033173712",
+      "rewardedId": "ca-app-pub-3940256099942544/5224354917",
+      "nativeId": "ca-app-pub-3940256099942544/2247696110"
+    },
+    "appodeal": {
+      "appKey": ""
+    },
+    "ironsource": {
+      "appKey": "85460dcd",
+      "bannerId": "thnfvcsog13bhn08",
+      "mrecId": "thnfvcsog13bhn08",
+      "interstitialId": "aeyqi3vqlv6o8sh9",
+      "rewardedId": "76yy3nay3ceui2a3"
+    },
+    "interstitial": { "everyClicks": 2, "minSecondsBetween": 35 }
+  },
+
+  "remoteAD": {
+    "status": false,
+    "banner": {
+      "imageUrl": "https://picsum.photos/seed/swiftdropbanner/728/120",
+      "clickUrl": "https://play.google.com/store/apps/details?id=com.swiftdrop.app",
+      "height": 60
+    },
+    "native": {
+      "imageUrl": "https://picsum.photos/seed/swiftdropnative/800/450",
+      "iconUrl": "https://picsum.photos/seed/swiftdropicon/128/128",
+      "title": "SwiftDrop",
+      "description": "Your own ad: set the image, text, button and link in this JSON.",
+      "cta": "Open",
+      "clickUrl": "https://play.google.com/store/apps/details?id=com.swiftdrop.app"
+    }
+  },
+
+  "AppRedirect": {
+    "status": false,
+    "version": "",
+    "packageName": "",
+    "message": "We have a new and faster file sharing app! Tap Continue to get it.",
+    "redirectURL": ""
+  },
+
+  "exit": {
+    "title": "Leaving already?",
+    "messages": [
+      "Your next big file is one tap away.",
+      "No cables, no internet, no limits. See you soon!",
+      "Friends nearby? Share your best photos in seconds.",
+      "Come back anytime: your phones are always ready to talk."
+    ]
+  },
+
+  "questionsEveryLaunch": false,
+  "questions": [
+    { "key": "share_what", "title": "What do you share the most? hhh",
+      "options": ["Photos", "Videos", "Music", "Apps", "Documents", "Everything"] },
+    { "key": "share_with", "title": "Who do you share with?",
+      "options": ["Friends", "Family", "Colleagues", "My other devices", "Classmates"] },
+    { "key": "language", "title": "What's your language?",
+      "options": ["English", "Español", "Français", "العربية", "Português", "Deutsch", "Italiano", "Türkçe", "Русский", "हिन्दी", "Bahasa Indonesia", "Other"] },
+    { "key": "country", "title": "What's your country?",
+      "options": ["United States", "United Kingdom", "Canada", "Australia", "India", "Brazil", "Mexico", "Spain", "France", "Germany", "Italy", "Turkey", "Egypt", "Morocco", "Algeria", "Tunisia", "Saudi Arabia", "United Arab Emirates", "Indonesia", "Philippines", "Pakistan", "Nigeria", "South Africa", "Russia", "Other"] }
+  ]
+}
