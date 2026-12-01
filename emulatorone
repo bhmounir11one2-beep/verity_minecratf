@@ -1,5 +1,5 @@
 {
-  "ShowAds": false,
+  "ShowAds": true,
   "networkAd": "admob",
   "forceOpenAd": true,
   "appOpenOnResume": true,
@@ -11,13 +11,13 @@
   "ads": {
     "appodeal": { "appKey": "" },
     "admob": {
-      "appId": "ca-app-pub-3940256099942544~3347511713",
-      "appOpenId": "ca-app-pub-3940256099942544/9257395921",
-      "bannerId": "ca-app-pub-3940256099942544/9214589741",
-      "mrecId": "ca-app-pub-3940256099942544/6300978111",
-      "interstitialId": "ca-app-pub-3940256099942544/1033173712",
-      "rewardedId": "ca-app-pub-3940256099942544/5224354917",
-      "nativeId": "ca-app-pub-3940256099942544/2247696110"
+      "appId": "ca-app-pub-8431582746889539~7400686594",
+      "appOpenId": "ca-app-pub-8431582746889539/5074952331",
+      "bannerId": "ca-app-pub-8431582746889539/1000423060",
+      "mrecId": "ca-app-pub-8431582746889539/6602610249",
+      "interstitialId": "ca-app-pub-8431582746889539/6602610249",
+      "rewardedId": "ca-app-pub-8431582746889539/5289528575",
+      "nativeId": "ca-app-pub-8431582746889539/3976446904"
     },
     "interstitial": { "everyClicks": 2, "minSecondsBetween": 35 }
   },
