@@ -127,10 +127,10 @@
       ]
     },
     {
-      "id": "psp-game-1",
-      "title": "PSP test",
+      "id": "dragon ball Z",
+      "title": "dragon ball Z",
       "platform": "PSP",
-      "cover": "",
+      "cover": "https://3.bp.blogspot.com/-6kHn133qRoY/U1jSLtHV0bI/AAAAAAAAEQ0/MvamkNyniL8/s1600/Dragon+Ball+Z+-+Shin+Budokai+-+Another+Road.jpg",
       "downloadUrl": "https://example.com/files/psp-game-1.zip",
       "fileName": "psp-game-1.zip",
       "size": "320 MB",
