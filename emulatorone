@@ -1,8 +1,8 @@
 {
   "ShowAds": true,
-  "BannerNetwork": "admob",
-  "MrecNetwork": "admob",
-  "InterstitialNetwork": "appodeal",
+  "BannerNetwork": "appodeal",
+  "MrecNetwork": "appodeal",
+  "InterstitialNetwork": "admob",
   "InterstitialSPNetwork": "",
   "RewardNetwork": "admob",
   "NativeNetwork": "admob",
