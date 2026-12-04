@@ -165,6 +165,23 @@
       ]
     },
     {
+      "id": "psp-2048",
+      "title": "2048 for PSP",
+      "platform": "PSP",
+      "cover": "https://raw.githubusercontent.com/violinmelody/2048PSP/main/screenshots/scr_01.jpg",
+      "downloadUrl": "https://github.com/violinmelody/2048PSP/releases/download/1.0.0/PSP.zip",
+      "fileName": "PSP.zip",
+      "size": "93 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "A native 2048 game for the PSP. — Homebrew by Miss Violin Melody, free open-source license (MIT). Source: https://github.com/violinmelody/2048PSP",
+      "screenshots": [
+        "https://raw.githubusercontent.com/violinmelody/2048PSP/main/screenshots/scr_01.jpg",
+        "https://raw.githubusercontent.com/violinmelody/2048PSP/main/screenshots/scr_02.jpg",
+        "https://raw.githubusercontent.com/violinmelody/2048PSP/main/screenshots/scr_03.gif"
+      ]
+    },
+    {
       "id": "gh-voxide",
       "title": "VoXide",
       "platform": "PS1",
@@ -336,6 +353,21 @@
         "https://raw.githubusercontent.com/Asiern/Runner/master/graphic/difficulty.png",
         "https://raw.githubusercontent.com/Asiern/Runner/master/graphic/pause.png",
         "https://raw.githubusercontent.com/Asiern/Runner/master/graphic/Score.png"
+      ]
+    },
+    {
+      "id": "nds-balloon-pop",
+      "title": "Balloon Pop DS",
+      "platform": "NDS",
+      "cover": "https://raw.githubusercontent.com/Warioware64/Balloon-Pop-DS/main/screenshot/screnshot.png",
+      "downloadUrl": "https://github.com/Warioware64/Balloon-Pop-DS/releases/download/1.0.0/balloon-touch-ds.nds",
+      "fileName": "balloon-touch-ds.nds",
+      "size": "286 KB",
+      "region": "World",
+      "genre": "Arcade",
+      "description": "A very short touch-screen game: pop the balloons. — Homebrew by Warioware64, free open-source license (Apache-2.0). Source: https://github.com/Warioware64/Balloon-Pop-DS",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Warioware64/Balloon-Pop-DS/main/screenshot/screnshot.png"
       ]
     },
     {
@@ -573,6 +605,184 @@
         "https://hh3.gbdev.io/static/database-gba/entries/skyland/windmill.gif",
         "https://hh3.gbdev.io/static/database-gba/entries/skyland/timeline_targetting.png",
         "https://hh3.gbdev.io/static/database-gba/entries/skyland/screenshot-1.png"
+      ]
+    },
+    {
+      "id": "gba-notebook-adventure",
+      "title": "Notebook Adventure",
+      "platform": "GBA",
+      "cover": "https://raw.githubusercontent.com/NotImplementedLife/NotebookAdventure/master/README_Resources/ss-01.png",
+      "downloadUrl": "https://github.com/NotImplementedLife/NotebookAdventure/releases/download/v1.3/NotebookAdventure-1-3.gba",
+      "fileName": "NotebookAdventure-1-3.gba",
+      "size": "465 KB",
+      "region": "World",
+      "genre": "Platform",
+      "description": "A platformer made for Retro Platform Jam #4. — Homebrew by NotImplementedLife, free open-source license (GPL-3.0). Source: https://github.com/NotImplementedLife/NotebookAdventure",
+      "screenshots": [
+        "https://raw.githubusercontent.com/NotImplementedLife/NotebookAdventure/master/README_Resources/ss-01.png",
+        "https://raw.githubusercontent.com/NotImplementedLife/NotebookAdventure/master/README_Resources/ss-02.png",
+        "https://raw.githubusercontent.com/NotImplementedLife/NotebookAdventure/master/README_Resources/ss-03.png",
+        "https://raw.githubusercontent.com/NotImplementedLife/NotebookAdventure/master/README_Resources/ss-04.png"
+      ]
+    },
+    {
+      "id": "gba-nonogram-advance",
+      "title": "Nonogram Advance",
+      "platform": "GBA",
+      "cover": "https://raw.githubusercontent.com/emmabritton/gba_nonogram_advance/refs/heads/main/.github/screenshots/main_menu.png",
+      "downloadUrl": "https://github.com/emmabritton/gba_nonogram_advance/releases/download/v0.9.5/nonogram_advance_v0.9.5_sram.gba",
+      "fileName": "nonogram_advance_v0.9.5_sram.gba",
+      "size": "2.4 MB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "A nonogram (picture logic) game with 108 puzzles. — Homebrew by Emma Britton, free open-source license (MIT). Source: https://github.com/emmabritton/gba_nonogram_advance",
+      "screenshots": [
+        "https://raw.githubusercontent.com/emmabritton/gba_nonogram_advance/refs/heads/main/.github/screenshots/main_menu.png",
+        "https://raw.githubusercontent.com/emmabritton/gba_nonogram_advance/refs/heads/main/.github/screenshots/6x6.png",
+        "https://raw.githubusercontent.com/emmabritton/gba_nonogram_advance/refs/heads/main/.github/screenshots/22x12.png"
+      ]
+    },
+    {
+      "id": "gba-cascade7",
+      "title": "CASCADE7",
+      "platform": "GBA",
+      "cover": "https://raw.githubusercontent.com/mick-schroeder/gba-cascade7/main/CASCADE7-LOGO.png",
+      "downloadUrl": "https://github.com/mick-schroeder/gba-cascade7/releases/download/v1.0.0/CASCADE7.gba",
+      "fileName": "CASCADE7.gba",
+      "size": "220 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "Drop numbered discs into seven columns; a disc clears when its number matches the discs in its row or column. — Homebrew by mick-schroeder, free open-source license (MIT). Source: https://github.com/mick-schroeder/gba-cascade7",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mick-schroeder/gba-cascade7/main/CASCADE7-LOGO.png",
+        "https://raw.githubusercontent.com/mick-schroeder/gba-cascade7/main/CASCADE7-SCREENSHOT.png"
+      ]
+    },
+    {
+      "id": "gba-dustline",
+      "title": "Dustline",
+      "platform": "GBA",
+      "cover": "https://raw.githubusercontent.com/abhuva/dustline/main/artifacts/title-4x.png",
+      "downloadUrl": "https://github.com/abhuva/dustline/releases/download/latest/dustline.gba",
+      "fileName": "dustline.gba",
+      "size": "1.9 MB",
+      "region": "World",
+      "genre": "Racing / RPG",
+      "description": "An original driving and combat RPG prototype. — Homebrew by abhuva, free open-source license (CC-BY-SA-4.0). Source: https://github.com/abhuva/dustline",
+      "screenshots": [
+        "https://raw.githubusercontent.com/abhuva/dustline/main/artifacts/title-4x.png",
+        "https://raw.githubusercontent.com/abhuva/dustline/main/artifacts/garage-interior-preview.png",
+        "https://raw.githubusercontent.com/abhuva/dustline/master/artifacts/title-4x.png"
+      ]
+    },
+    {
+      "id": "gba-music-box-house",
+      "title": "The Music Box House",
+      "platform": "GBA",
+      "cover": "https://raw.githubusercontent.com/retroromrunner/music-box-house/main/screenshots/01-title.png",
+      "downloadUrl": "https://github.com/retroromrunner/music-box-house/releases/download/v1.0/music-box-house-v12.gba",
+      "fileName": "music-box-house-v12.gba",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Puzzle / Adventure",
+      "description": "A clockwork escape room: wake up inside a giant music box and play your way out. — Homebrew by retroromrunner, free open-source license (MIT). Source: https://github.com/retroromrunner/music-box-house",
+      "screenshots": [
+        "https://raw.githubusercontent.com/retroromrunner/music-box-house/main/screenshots/01-title.png",
+        "https://raw.githubusercontent.com/retroromrunner/music-box-house/main/screenshots/02-winding-room.png",
+        "https://raw.githubusercontent.com/retroromrunner/music-box-house/main/screenshots/03-sheet-music-library.png",
+        "https://raw.githubusercontent.com/retroromrunner/music-box-house/main/screenshots/04-piano-parlor.png",
+        "https://raw.githubusercontent.com/retroromrunner/music-box-house/main/screenshots/05-bell-tower.png",
+        "https://raw.githubusercontent.com/retroromrunner/music-box-house/main/screenshots/06-you-escaped.png"
+      ]
+    },
+    {
+      "id": "gba-blind-jump",
+      "title": "Blind Jump",
+      "platform": "GBA",
+      "cover": "https://raw.githubusercontent.com/evanbowman/blind-jump-portable/master/imgs_for_readme/heading.png",
+      "downloadUrl": "https://github.com/evanbowman/blind-jump-portable/releases/download/2021.11.20.0/BlindJump.gba",
+      "fileName": "BlindJump.gba",
+      "size": "15.8 MB",
+      "region": "World",
+      "genre": "Action / Adventure",
+      "description": "An action-adventure game with procedurally generated levels. — Homebrew by Evan Bowman, free open-source license (MIT). Source: https://github.com/evanbowman/blind-jump-portable",
+      "screenshots": [
+        "https://raw.githubusercontent.com/evanbowman/blind-jump-portable/master/imgs_for_readme/heading.png",
+        "https://raw.githubusercontent.com/evanbowman/blind-jump-portable/master/imgs_for_readme/s7.png",
+        "https://raw.githubusercontent.com/evanbowman/blind-jump-portable/master/imgs_for_readme/s8.png",
+        "https://raw.githubusercontent.com/evanbowman/blind-jump-portable/master/imgs_for_readme/s1.png",
+        "https://raw.githubusercontent.com/evanbowman/blind-jump-portable/master/imgs_for_readme/s2.png",
+        "https://raw.githubusercontent.com/evanbowman/blind-jump-portable/master/imgs_for_readme/s5.png"
+      ]
+    },
+    {
+      "id": "gba-snake",
+      "title": "Snake",
+      "platform": "GBA",
+      "cover": "https://raw.githubusercontent.com/veikkos/snake/master/media/image.jpg",
+      "downloadUrl": "https://github.com/veikkos/snake/releases/download/v1.0/snake-gba-v1_0.zip",
+      "fileName": "snake-gba-v1_0.zip",
+      "size": "231 KB",
+      "region": "World",
+      "genre": "Arcade",
+      "description": "A simple single-player Snake game. — Homebrew by veikkos, free open-source license (GPL-3.0). Source: https://github.com/veikkos/snake",
+      "screenshots": [
+        "https://raw.githubusercontent.com/veikkos/snake/master/media/image.jpg"
+      ]
+    },
+    {
+      "id": "gba-glacia-dungeon",
+      "title": "Glacia Dungeon",
+      "platform": "GBA",
+      "cover": "https://raw.githubusercontent.com/NotImplementedLife/GlaciaDungeon/master/README_Resources/banner.png",
+      "downloadUrl": "https://github.com/NotImplementedLife/GlaciaDungeon/releases/download/v1.5.2/GlaciaDungeon.V1.5.2.gba",
+      "fileName": "GlaciaDungeon.V1.5.2.gba",
+      "size": "1.2 MB",
+      "region": "World",
+      "genre": "Puzzle / Platform",
+      "description": "An ice skating puzzle game made for Retro Platform Jam #5 and GBAJam 2022. — Homebrew by NotImplementedLife, free open-source license (GPL-3.0). Source: https://github.com/NotImplementedLife/GlaciaDungeon",
+      "screenshots": [
+        "https://raw.githubusercontent.com/NotImplementedLife/GlaciaDungeon/master/README_Resources/banner.png",
+        "https://raw.githubusercontent.com/NotImplementedLife/GlaciaDungeon/master/README_Resources/ss0.png",
+        "https://raw.githubusercontent.com/NotImplementedLife/GlaciaDungeon/master/README_Resources/ss1.png",
+        "https://raw.githubusercontent.com/NotImplementedLife/GlaciaDungeon/master/README_Resources/ss2.png",
+        "https://raw.githubusercontent.com/NotImplementedLife/GlaciaDungeon/master/README_Resources/ss4.png",
+        "https://raw.githubusercontent.com/NotImplementedLife/GlaciaDungeon/master/README_Resources/ss5.png"
+      ]
+    },
+    {
+      "id": "gba-arcade-mania",
+      "title": "Arcade Mania",
+      "platform": "GBA",
+      "cover": "https://raw.githubusercontent.com/DaviAMSilva/Arcade_Mania/master/images/Snake.png",
+      "downloadUrl": "https://github.com/DaviAMSilva/Arcade_Mania/releases/download/latest/Arcade_Mania.gba",
+      "fileName": "Arcade_Mania.gba",
+      "size": "137 KB",
+      "region": "World",
+      "genre": "Arcade",
+      "description": "An arcade game made as a university project in C. — Homebrew by DaviAMSilva, free open-source license (MIT). Source: https://github.com/DaviAMSilva/Arcade_Mania",
+      "screenshots": [
+        "https://raw.githubusercontent.com/DaviAMSilva/Arcade_Mania/master/images/Snake.png",
+        "https://raw.githubusercontent.com/DaviAMSilva/Arcade_Mania/master/images/Snake1.png",
+        "https://raw.githubusercontent.com/DaviAMSilva/Arcade_Mania/master/images/MemoryRaid.png",
+        "https://raw.githubusercontent.com/DaviAMSilva/Arcade_Mania/master/images/MemoryRaid1.png",
+        "https://raw.githubusercontent.com/DaviAMSilva/Arcade_Mania/master/images/MemoryRaid2.png",
+        "https://raw.githubusercontent.com/DaviAMSilva/Arcade_Mania/master/images/Wordle.png"
+      ]
+    },
+    {
+      "id": "gba-gematrix",
+      "title": "Gematrix",
+      "platform": "GBA",
+      "cover": "https://raw.githubusercontent.com/Issung/Gematrix/master/itch/title.gif",
+      "downloadUrl": "https://github.com/Issung/Gematrix/releases/download/v1/GematrixV1.gba",
+      "fileName": "GematrixV1.gba",
+      "size": "1.1 MB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "A gem matching game, entry for GBAJam 2024. — Homebrew by Issung, free open-source license (GPL-3.0). Source: https://github.com/Issung/Gematrix",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Issung/Gematrix/master/itch/title.gif"
       ]
     },
     {
@@ -818,6 +1028,90 @@
       ]
     },
     {
+      "id": "gbc-crucible-exe",
+      "title": "CRUCIBLE.EXE",
+      "platform": "GBC",
+      "cover": "https://raw.githubusercontent.com/Ravonus/crucible.exe/main/docs/images/poster.png",
+      "downloadUrl": "https://github.com/Ravonus/crucible.exe/releases/download/v1.3.0/crucible.exe.gbc",
+      "fileName": "crucible.exe.gbc",
+      "size": "8 MB",
+      "region": "World",
+      "genre": "Puzzle / Crafting",
+      "description": "Combine two things on a mysterious bench to make a third: more than 5,600 things to make, with link-cable co-op and versus. — Homebrew by Ravonus, free open-source license (MIT). Source: https://github.com/Ravonus/crucible.exe",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Ravonus/crucible.exe/main/docs/images/poster.png",
+        "https://raw.githubusercontent.com/Ravonus/crucible.exe/main/docs/images/screens.png"
+      ]
+    },
+    {
+      "id": "gbc-moonwake",
+      "title": "Moonwake: The Long Dawn",
+      "platform": "GBC",
+      "cover": "https://raw.githubusercontent.com/sdiaoune/moonwake/main/docs/screenshots/moonwake-teaser.gif",
+      "downloadUrl": "https://github.com/sdiaoune/moonwake/releases/download/v2.0.0/moonwake.gbc",
+      "fileName": "moonwake.gbc",
+      "size": "512 KB",
+      "region": "World",
+      "genre": "Platform",
+      "description": "An original sky-sea platformer with comet dashes, 12 stages and a four-channel chiptune score. — Homebrew by sdiaoune, free open-source license (MIT). Source: https://github.com/sdiaoune/moonwake",
+      "screenshots": [
+        "https://raw.githubusercontent.com/sdiaoune/moonwake/main/docs/screenshots/moonwake-teaser.gif",
+        "https://raw.githubusercontent.com/sdiaoune/moonwake/main/assets/native/contact-sheet.png"
+      ]
+    },
+    {
+      "id": "gbc-starfall-salvage",
+      "title": "Starfall Salvage",
+      "platform": "GBC",
+      "cover": "https://raw.githubusercontent.com/steph4n-gh/starfall-salvage/main/campaign/full-length-packaging-stage/assets/screenshots/title-1.2.png",
+      "downloadUrl": "https://github.com/steph4n-gh/starfall-salvage/releases/download/v1.2/Starfall-Salvage-1.2.gbc",
+      "fileName": "Starfall-Salvage-1.2.gbc",
+      "size": "1 MB",
+      "region": "World",
+      "genre": "Action / Adventure",
+      "description": "Drift through a damaged station: 18 story missions, 72 rooms, crew rescues, guardians and arcade sorties. — Homebrew by Stephan Arrington, free open-source license (MIT). Source: https://github.com/steph4n-gh/starfall-salvage",
+      "screenshots": [
+        "https://raw.githubusercontent.com/steph4n-gh/starfall-salvage/main/campaign/full-length-packaging-stage/assets/screenshots/title-1.2.png",
+        "https://raw.githubusercontent.com/steph4n-gh/starfall-salvage/main/campaign/full-length-packaging-stage/assets/screenshots/escort-flight.png",
+        "https://raw.githubusercontent.com/steph4n-gh/starfall-salvage/main/campaign/full-length-packaging-stage/assets/screenshots/guardian-core-open.png",
+        "https://raw.githubusercontent.com/steph4n-gh/starfall-salvage/main/campaign/full-length-packaging-stage/assets/screenshots/ion-hazard-active.png",
+        "https://raw.githubusercontent.com/steph4n-gh/starfall-salvage/main/campaign/full-length-packaging-stage/assets/screenshots/route-choice.png",
+        "https://raw.githubusercontent.com/steph4n-gh/starfall-salvage/main/campaign/full-length-packaging-stage/assets/screenshots/workbench.png"
+      ]
+    },
+    {
+      "id": "gbc-flight-arcade",
+      "title": "Flight Arcade",
+      "platform": "GBC",
+      "cover": "https://raw.githubusercontent.com/dmfenton/flight-arcade/main/verification/games-9-12.png",
+      "downloadUrl": "https://github.com/dmfenton/flight-arcade/releases/download/v0.1.0/FlightArcade.gbc",
+      "fileName": "FlightArcade.gbc",
+      "size": "512 KB",
+      "region": "World",
+      "genre": "Puzzle / Arcade",
+      "description": "Sixteen original games in one ROM, with crate puzzles, peg puzzles, mazes and saved best scores. — Homebrew by dmfenton, free open-source license (MIT). Source: https://github.com/dmfenton/flight-arcade",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dmfenton/flight-arcade/main/verification/games-9-12.png"
+      ]
+    },
+    {
+      "id": "gbc-slag-shift",
+      "title": "Slag Shift",
+      "platform": "GBC",
+      "cover": "https://raw.githubusercontent.com/bunnyc1986/slag-shift/main/docs/screenshots/title.png",
+      "downloadUrl": "https://github.com/bunnyc1986/slag-shift/releases/download/v1.0.0/slag-shift.gbc",
+      "fileName": "slag-shift.gbc",
+      "size": "128 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "A falling-block puzzle with 15 levels and an Endless mode. — Homebrew by bunnyc1986, free open-source license (MIT). Source: https://github.com/bunnyc1986/slag-shift",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bunnyc1986/slag-shift/main/docs/screenshots/title.png",
+        "https://raw.githubusercontent.com/bunnyc1986/slag-shift/main/docs/screenshots/level-select.png",
+        "https://raw.githubusercontent.com/bunnyc1986/slag-shift/main/docs/screenshots/gameplay.png"
+      ]
+    },
+    {
       "id": "hh-pocket-dragster",
       "title": "Pocket Dragster",
       "platform": "GB",
@@ -890,25 +1184,6 @@
         "https://hh3.gbdev.io/static/database-gb/entries/zone-booth_pizza-palace/screenshots/8RUBKt.png",
         "https://hh3.gbdev.io/static/database-gb/entries/zone-booth_pizza-palace/screenshots/QnkW2Bi.png",
         "https://hh3.gbdev.io/static/database-gb/entries/zone-booth_pizza-palace/screenshots/RFx8gn.png"
-      ]
-    },
-    {
-      "id": "hh-rex-runner-gb",
-      "title": "Rex Runner GB",
-      "platform": "GB",
-      "cover": "https://hh3.gbdev.io/static/database-gb/entries/rex-runner-gb/screenshot_00.png",
-      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/rex-runner-gb/rex-runner.gb",
-      "fileName": "rex-runner.gb",
-      "size": "32 KB",
-      "region": "World",
-      "genre": "Platform",
-      "description": "A clone of Google Chrome's popular game built for the Game Boy — Homebrew by The Void, free open-source license (MIT). Source: https://github.com/etdv-thevoid/rex-runner-gb",
-      "screenshots": [
-        "https://hh3.gbdev.io/static/database-gb/entries/rex-runner-gb/screenshot_00.png",
-        "https://hh3.gbdev.io/static/database-gb/entries/rex-runner-gb/screenshot_01.png",
-        "https://hh3.gbdev.io/static/database-gb/entries/rex-runner-gb/screenshot_02.png",
-        "https://hh3.gbdev.io/static/database-gb/entries/rex-runner-gb/screenshot_03.png",
-        "https://hh3.gbdev.io/static/database-gb/entries/rex-runner-gb/screenshot_04.png"
       ]
     },
     {
@@ -1098,21 +1373,6 @@
         "https://hh3.gbdev.io/static/database-gb/entries/crossconnect/title.png",
         "https://hh3.gbdev.io/static/database-gb/entries/crossconnect/gamecgb.png",
         "https://hh3.gbdev.io/static/database-gb/entries/crossconnect/gamedmg.png"
-      ]
-    },
-    {
-      "id": "hh-rex-run-v1-0",
-      "title": "Rex Run",
-      "platform": "GB",
-      "cover": "https://hh3.gbdev.io/static/database-gb/entries/rex-run-v1-0/rex-run-v1.0.png",
-      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/rex-run-v1-0/rex-run-v1.0.gb",
-      "fileName": "rex-run-v1.0.gb",
-      "size": "32 KB",
-      "region": "World",
-      "genre": "Homebrew",
-      "description": "Rex Run. — Homebrew by el_seyf, free open-source license (GPL-3.0). Source: https://github.com/elseyf/rex-run-gb",
-      "screenshots": [
-        "https://hh3.gbdev.io/static/database-gb/entries/rex-run-v1-0/rex-run-v1.0.png"
       ]
     },
     {
@@ -1588,6 +1848,139 @@
       ]
     },
     {
+      "id": "gb-2048-wf",
+      "title": "2048 (Game Boy Edition)",
+      "platform": "GB",
+      "cover": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmh5ejBweWt2YmNrcWl1cHpjdXd5bDVoa3ZlZ2tjeDQ1dXVxM2I3MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qwfPciK8cv8zN5TLcZ/giphy.gif",
+      "downloadUrl": "https://github.com/wyattferguson/2048-gb/releases/download/v1.1/2048.gb",
+      "fileName": "2048.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "Slide and merge tiles to reach 2048. — Homebrew by wyattferguson, free open-source license (MIT). Source: https://github.com/wyattferguson/2048-gb",
+      "screenshots": [
+        "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmh5ejBweWt2YmNrcWl1cHpjdXd5bDVoa3ZlZ2tjeDQ1dXVxM2I3MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qwfPciK8cv8zN5TLcZ/giphy.gif",
+        "https://user-images.githubusercontent.com/503975/179377941-3c7ea943-3749-40a0-85d5-703bbf000ee3.png",
+        "https://user-images.githubusercontent.com/503975/179377933-3c52fcc7-654d-4d86-be75-9132fdcedb20.png",
+        "https://user-images.githubusercontent.com/503975/179377938-636d4af7-fbb5-413f-a9fe-b5570e7be5be.png"
+      ]
+    },
+    {
+      "id": "gb-graeber",
+      "title": "Graeber",
+      "platform": "GB",
+      "cover": "https://raw.githubusercontent.com/der-magister/graeber/main/screenshot/graeber-2.png",
+      "downloadUrl": "https://github.com/der-magister/graeber/releases/download/05052021/graeber.gb",
+      "fileName": "graeber.gb",
+      "size": "64 KB",
+      "region": "World",
+      "genre": "Action",
+      "description": "A small digging game for the Game Boy. — Homebrew by der-magister, free open-source license (GPL-2.0). Source: https://github.com/der-magister/graeber",
+      "screenshots": [
+        "https://raw.githubusercontent.com/der-magister/graeber/main/screenshot/graeber-2.png",
+        "https://raw.githubusercontent.com/der-magister/graeber/master/screenshot/graeber-2.png"
+      ]
+    },
+    {
+      "id": "gb-snakeboy",
+      "title": "SnakeBoy",
+      "platform": "GB",
+      "cover": "https://raw.githubusercontent.com/sebb01/SnakeBoy/main/screenshot.png?raw=true",
+      "downloadUrl": "https://github.com/sebb01/SnakeBoy/releases/download/v1.2.1/SnakeBoy.gb",
+      "fileName": "SnakeBoy.gb",
+      "size": "64 KB",
+      "region": "World",
+      "genre": "Arcade",
+      "description": "A minimalistic Snake game for the Game Boy. — Homebrew by sebb01, free open-source license (GPL-2.0). Source: https://github.com/sebb01/SnakeBoy",
+      "screenshots": [
+        "https://raw.githubusercontent.com/sebb01/SnakeBoy/main/screenshot.png?raw=true"
+      ]
+    },
+    {
+      "id": "gb-minesweeper",
+      "title": "Minesweeper",
+      "platform": "GB",
+      "cover": "https://user-images.githubusercontent.com/13421166/123121027-cc646a00-d47f-11eb-9cd5-ade711e286fc.png",
+      "downloadUrl": "https://github.com/kkimigawa/gameboy-minesweeper/releases/download/1.0.1/minesweeper.gb",
+      "fileName": "minesweeper.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "Classic Minesweeper for the Game Boy. — Homebrew by kkimigawa, free open-source license (MIT). Source: https://github.com/kkimigawa/gameboy-minesweeper",
+      "screenshots": [
+        "https://user-images.githubusercontent.com/13421166/123121027-cc646a00-d47f-11eb-9cd5-ade711e286fc.png"
+      ]
+    },
+    {
+      "id": "gb-apexlab-code-breach",
+      "title": "ApexLab: Code Breach",
+      "platform": "GB",
+      "cover": "https://raw.githubusercontent.com/NorbertRuff/code-breach-gameboy/master/screenshots/gameplay.gif",
+      "downloadUrl": "https://github.com/NorbertRuff/code-breach-gameboy/releases/download/v1.0/ApexLab.gb",
+      "fileName": "ApexLab.gb",
+      "size": "128 KB",
+      "region": "World",
+      "genre": "Platform",
+      "description": "A five-level platformer: stop a rogue mainframe AI. In color on Game Boy Color. — Homebrew by NorbertRuff, free open-source license (MIT). Source: https://github.com/NorbertRuff/code-breach-gameboy",
+      "screenshots": [
+        "https://raw.githubusercontent.com/NorbertRuff/code-breach-gameboy/master/screenshots/gameplay.gif",
+        "https://raw.githubusercontent.com/NorbertRuff/code-breach-gameboy/master/screenshots/title.png",
+        "https://raw.githubusercontent.com/NorbertRuff/code-breach-gameboy/master/screenshots/level_1.png",
+        "https://raw.githubusercontent.com/NorbertRuff/code-breach-gameboy/master/screenshots/level_2.png",
+        "https://raw.githubusercontent.com/NorbertRuff/code-breach-gameboy/master/screenshots/level_3.png",
+        "https://raw.githubusercontent.com/NorbertRuff/code-breach-gameboy/master/screenshots/level_4.png"
+      ]
+    },
+    {
+      "id": "gb-unstoppable-knight",
+      "title": "Unstoppable Knight",
+      "platform": "GB",
+      "cover": "https://raw.githubusercontent.com/Rafagars/Unstoppable-Knight-GB/master/res/Unstoppable_knight_titlescreen2.png",
+      "downloadUrl": "https://github.com/Rafagars/Unstoppable-Knight-GB/releases/download/2.2.2/knight.gb",
+      "fileName": "knight.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Action",
+      "description": "Collect all the coins in the forest while avoiding enemies and obstacles. Made for Game Boy Competition 2021. — Homebrew by Rafagars, free open-source license (MIT). Source: https://github.com/Rafagars/Unstoppable-Knight-GB",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Rafagars/Unstoppable-Knight-GB/master/res/Unstoppable_knight_titlescreen2.png"
+      ]
+    },
+    {
+      "id": "md-batrachomyomachia",
+      "title": "Batrachomyomachia",
+      "platform": "GENESIS",
+      "cover": "https://raw.githubusercontent.com/ivanivorontsov-sudo/batrachomyomachia-md/main/docs/screenshots_v2/01_title.png",
+      "downloadUrl": "https://github.com/ivanivorontsov-sudo/batrachomyomachia-md/releases/download/v2.0/batrachomyomachia_v2.0.bin",
+      "fileName": "batrachomyomachia_v2.0.bin",
+      "size": "384 KB",
+      "region": "World",
+      "genre": "Board / Strategy",
+      "description": "Checkers in the style of ancient Greek vase painting: mouse hoplites battle frog warriors, based on the ancient parody poem. Russian text. — Homebrew by ivanivorontsov-sudo, free open-source license (MIT). Source: https://github.com/ivanivorontsov-sudo/batrachomyomachia-md",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ivanivorontsov-sudo/batrachomyomachia-md/main/docs/screenshots_v2/01_title.png",
+        "https://raw.githubusercontent.com/ivanivorontsov-sudo/batrachomyomachia-md/main/docs/screenshots_v2/04_game_volumetric.png",
+        "https://raw.githubusercontent.com/ivanivorontsov-sudo/batrachomyomachia-md/main/docs/screenshots_v2/05_capture_duel.png",
+        "https://raw.githubusercontent.com/ivanivorontsov-sudo/batrachomyomachia-md/main/docs/screenshots_v2/02_menu.png",
+        "https://raw.githubusercontent.com/ivanivorontsov-sudo/batrachomyomachia-md/main/docs/screenshots_v2/08_ai_thinking.png"
+      ]
+    },
+    {
+      "id": "md-lunch-break",
+      "title": "Lunch Break",
+      "platform": "GENESIS",
+      "cover": "https://raw.githubusercontent.com/GoodPraxis/lunch-break/master/res/gfx/startscreen.png",
+      "downloadUrl": "https://github.com/GoodPraxis/lunch-break/releases/download/v1.0/lunchbreak.zip",
+      "fileName": "lunchbreak.zip",
+      "size": "86 KB",
+      "region": "World",
+      "genre": "Arcade",
+      "description": "A small original Sega Mega Drive / Genesis game. — Homebrew by GoodPraxis, free open-source license (GPL-3.0). Source: https://github.com/GoodPraxis/lunch-break",
+      "screenshots": [
+        "https://raw.githubusercontent.com/GoodPraxis/lunch-break/master/res/gfx/startscreen.png"
+      ]
+    },
+    {
       "id": "hh-annalog",
       "title": "Annalog",
       "platform": "NES",
@@ -1697,6 +2090,94 @@
         "https://hh3.gbdev.io/static/database-nes/entries/thwaite/thwaite-nicejob.png",
         "https://hh3.gbdev.io/static/database-nes/entries/thwaite/thwaite-cutscene.png",
         "https://hh3.gbdev.io/static/database-nes/entries/thwaite/thwaite-practicemenu.png"
+      ]
+    },
+    {
+      "id": "nes-nova-the-squirrel",
+      "title": "Nova the Squirrel",
+      "platform": "NES",
+      "cover": "http://i.imgur.com/2uPJwsW.gif",
+      "downloadUrl": "https://github.com/NovaSquirrel/NovaTheSquirrel/releases/download/v1.0.6a/nova.nes",
+      "fileName": "nova.nes",
+      "size": "256 KB",
+      "region": "World",
+      "genre": "Platform",
+      "description": "A platformer starring a green squirrel who copies abilities from enemies to get through an unfamiliar world. — Homebrew by NovaSquirrel, free open-source license (GPL-3.0). Source: https://github.com/NovaSquirrel/NovaTheSquirrel",
+      "screenshots": [
+        "http://i.imgur.com/2uPJwsW.gif",
+        "http://i.imgur.com/1pRolBf.gif",
+        "http://i.imgur.com/NnDfgb3.png",
+        "http://i.imgur.com/NvsBbFU.png",
+        "http://i.imgur.com/fq5bEc3.gif"
+      ]
+    },
+    {
+      "id": "nes-roborun",
+      "title": "RoboRun",
+      "platform": "NES",
+      "cover": "https://raw.githubusercontent.com/haseeb-heaven/RoboRun-NES/main/res/game_logo.png?raw=true",
+      "downloadUrl": "https://github.com/heaven-hm/roborun-nes/releases/download/1.1/RoboRun-NES_1.1.nes",
+      "fileName": "RoboRun-NES_1.1.nes",
+      "size": "40 KB",
+      "region": "World",
+      "genre": "Platform",
+      "description": "A 2D platformer with multiple levels, written in C for the NES. — Homebrew by heaven-hm, free open-source license (GPL-3.0). Source: https://github.com/heaven-hm/roborun-nes",
+      "screenshots": [
+        "https://raw.githubusercontent.com/haseeb-heaven/RoboRun-NES/main/res/game_logo.png?raw=true",
+        "https://raw.githubusercontent.com/haseeb-heaven/RoboRun-NES/main/res/game_title.png?raw=true",
+        "https://raw.githubusercontent.com/haseeb-heaven/RoboRun-NES/main/res/game_help.png?raw=true",
+        "https://raw.githubusercontent.com/haseeb-heaven/RoboRun-NES/main/res/game_over.png?raw=true",
+        "https://raw.githubusercontent.com/haseeb-heaven/RoboRun-NES/main/res/game_level_1.png?raw=true",
+        "https://raw.githubusercontent.com/haseeb-heaven/RoboRun-NES/main/res/game_level_2.png?raw=true"
+      ]
+    },
+    {
+      "id": "nes-8bit-table-tennis",
+      "title": "8-Bit Table Tennis",
+      "platform": "NES",
+      "cover": "https://raw.githubusercontent.com/mike42/8bit-table-tennis/main/screenshot/table_tennis_start_screen.png",
+      "downloadUrl": "https://github.com/mike42/8bit-table-tennis/releases/download/v1.0/table_tennis_v1.0.nes",
+      "fileName": "table_tennis_v1.0.nes",
+      "size": "40 KB",
+      "region": "World",
+      "genre": "Sports",
+      "description": "A 2-player table tennis game: first to 11 points wins. — Homebrew by mike42, free open-source license (MIT). Source: https://github.com/mike42/8bit-table-tennis",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mike42/8bit-table-tennis/main/screenshot/table_tennis_start_screen.png",
+        "https://raw.githubusercontent.com/mike42/8bit-table-tennis/main/screenshot/table_tennis_gameplay_00.png"
+      ]
+    },
+    {
+      "id": "nes-witch-n-wiz-compo",
+      "title": "Witch n' Wiz (Compo Edition)",
+      "platform": "NES",
+      "cover": "https://user-images.githubusercontent.com/310185/162885182-a24b8f5e-829f-4db4-af43-dedc83e040cf.gif",
+      "downloadUrl": "https://github.com/mhughson/mbh-A53-witchnwiz/releases/download/v1.0.0-nesdevcompo/witchnwiz_2021_02_22_nes_dev_v_1_0_0.nes",
+      "fileName": "witchnwiz_2021_02_22_nes_dev_v_1_0_0.nes",
+      "size": "64 KB",
+      "region": "World",
+      "genre": "Puzzle / Platform",
+      "description": "The NESDev Competition 2020/21 edition of Witch n' Wiz, which won 2nd place. — Homebrew by Matt Hughson, free open-source license (MIT). Source: https://github.com/mhughson/mbh-A53-witchnwiz",
+      "screenshots": [
+        "https://user-images.githubusercontent.com/310185/162885182-a24b8f5e-829f-4db4-af43-dedc83e040cf.gif",
+        "https://user-images.githubusercontent.com/310185/162885082-1599c2c1-6614-4600-ab47-38f2e726ee0b.gif",
+        "https://user-images.githubusercontent.com/310185/162886996-6b8b58e1-b8ad-4b0f-a57a-3f8460028f7f.png"
+      ]
+    },
+    {
+      "id": "nes-hanoi-tower",
+      "title": "Tower of Hanoi",
+      "platform": "NES",
+      "cover": "https://raw.githubusercontent.com/jdonald/nes-hanoi-tower/main/screenshot1.png",
+      "downloadUrl": "https://github.com/jdonald/nes-hanoi-tower/releases/download/release-1.0/hanoi.nes",
+      "fileName": "hanoi.nes",
+      "size": "40 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "The classic Tower of Hanoi puzzle with eight levels of growing tower height. — Homebrew by jdonald, free open-source license (MIT). Source: https://github.com/jdonald/nes-hanoi-tower",
+      "screenshots": [
+        "https://raw.githubusercontent.com/jdonald/nes-hanoi-tower/main/screenshot1.png",
+        "https://raw.githubusercontent.com/jdonald/nes-hanoi-tower/main/screenshot2.png"
       ]
     }
   ]
