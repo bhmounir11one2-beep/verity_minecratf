@@ -51,12 +51,12 @@
     "RewardedId": ""
   },
   "IronSource": {
-    "AppKey": "2a373ca4d",
-    "BannerId": "",
+    "AppKey": "2a3779c55",
+    "BannerId": "dmlwn4ekqhpqwr93",
     "MrecId": "",
-    "InterstitialId": "",
-    "InterstitialSPId": "",
-    "RewardedId": ""
+    "InterstitialId": "um3011fs3c77np5g",
+    "InterstitialSPId": "um3011fs3c77np5g",
+    "RewardedId": "kh9qiu3u1acppswf"
   },
   "AppLovin": {
     "SdkKey": "",
