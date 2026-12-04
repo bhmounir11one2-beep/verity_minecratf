@@ -17,8 +17,15 @@
   "appOpenOnResume": true,
   "rewardedForQrSave": true,
   "rewardedForDownload": true,
-  "splash": { "appOpenWaitMs": 10000 },
-  "ads": { "interstitial": { "everyClicks": 1, "minSecondsBetween": 10 } },
+  "splash": {
+    "appOpenWaitMs": 10000
+  },
+  "ads": {
+    "interstitial": {
+      "everyClicks": 1,
+      "minSecondsBetween": 10
+    }
+  },
   "AdMob": {
     "AppId": "ca-app-pub-8431582746889539~5045592784",
     "BannerId": "ca-app-pub-8431582746889539/8956384805",
@@ -29,11 +36,46 @@
     "AppOpenId": "ca-app-pub-8431582746889539/2742863075",
     "NativeId": "ca-app-pub-8431582746889539/3866875507"
   },
-  "Appodeal": { "AppKey": "5531d54300ddde1f170ee283ec484134dda4f4c5a6e9b020", "BannerEnabled": true, "InterstitialEnabled": true, "RewardedEnabled": true, "NativeEnabled": true },
-  "Unity": { "GameId": "", "BannerId": "", "InterstitialId": "", "InterstitialSPId": "", "RewardedId": "" },
-  "IronSource": { "AppKey": "", "BannerId": "", "MrecId": "", "InterstitialId": "", "InterstitialSPId": "", "RewardedId": "" },
-  "AppLovin": { "SdkKey": "", "BannerId": "", "MrecId": "", "InterstitialId": "", "InterstitialSPId": "", "RewardedId": "", "AppOpenId": "", "NativeId": "" },
-  "Facebook": { "BannerId": "", "MrecId": "", "InterstitialId": "", "InterstitialSPId": "", "RewardedId": "", "NativeId": "" },
+  "Appodeal": {
+    "AppKey": "5531d54300ddde1f170ee283ec484134dda4f4c5a6e9b020",
+    "BannerEnabled": true,
+    "InterstitialEnabled": true,
+    "RewardedEnabled": true,
+    "NativeEnabled": true
+  },
+  "Unity": {
+    "GameId": "",
+    "BannerId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": ""
+  },
+  "IronSource": {
+    "AppKey": "",
+    "BannerId": "",
+    "MrecId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": ""
+  },
+  "AppLovin": {
+    "SdkKey": "",
+    "BannerId": "",
+    "MrecId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": "",
+    "AppOpenId": "",
+    "NativeId": ""
+  },
+  "Facebook": {
+    "BannerId": "",
+    "MrecId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": "",
+    "NativeId": ""
+  },
   "Fallback": {},
   "remoteAD": {
     "status": false,
@@ -61,8 +103,18 @@
   "qr": {
     "shareUrl": "",
     "pages": [
-      { "title": "Join our community", "description": "News, tips and support.", "content": "https://t.me/your_channel", "buttonLabel": "Open Telegram" },
-      { "title": "Rate ARMSX2 (PS3 Emulator)", "description": "Scan on another phone to open the store page.", "content": "https://play.google.com/store/apps/details?id=com.psemulator.drastiemu", "buttonLabel": "Open store" }
+      {
+        "title": "Join our community",
+        "description": "News, tips and support.",
+        "content": "https://t.me/your_channel",
+        "buttonLabel": "Open Telegram"
+      },
+      {
+        "title": "Rate ARMSX2 (PS3 Emulator)",
+        "description": "Scan on another phone to open the store page.",
+        "content": "https://play.google.com/store/apps/details?id=com.psemulator.drastiemu",
+        "buttonLabel": "Open store"
+      }
     ]
   },
   "exit": {
@@ -75,81 +127,1375 @@
   },
   "catalog": {
     "title": "Games",
-    "platforms": ["PSP", "PS1", "SNES", "GBA", "NES", "GB", "GBC", "PS2", "PS3"],
+    "platforms": [
+      "GBA",
+      "GBC",
+      "GB",
+      "NES"
+    ],
     "gamesUrl": ""
   },
   "games": [
     {
-      "id": "ucity", "title": "µCity", "platform": "GBC",
-      "cover": "https://raw.githubusercontent.com/AntonioND/ucity/master/screenshot.png",
-      "downloadUrl": "https://github.com/AntonioND/ucity/releases/download/v1.3/ucity.gbc",
-      "fileName": "ucity.gbc", "size": "128 KB", "region": "World", "genre": "City builder", "rating": 4.7, "downloads": 2500,
-      "description": "Build and manage your own city: zone land, lay roads and power lines, and keep your citizens happy through disasters. Open-source homebrew by Antonio Niño Díaz (GPLv3).",
-      "screenshots": ["https://raw.githubusercontent.com/AntonioND/ucity/master/screenshot.png"],
-      "featured": false
-    },
-    {
-      "id": "thwaite", "title": "Thwaite", "platform": "NES",
-      "cover": "https://raw.githubusercontent.com/pinobatch/thwaite-nes/master/docs/manual_title.png",
-      "downloadUrl": "https://github.com/pinobatch/thwaite-nes/releases/download/v0.04/thwaite.nes",
-      "fileName": "thwaite.nes", "size": "24 KB", "region": "World", "genre": "Arcade", "rating": 4.4, "downloads": 1800,
-      "description": "Defend the villages from falling missiles in this missile-command style arcade game for one or two players. Open-source homebrew by Damian Yerrick (GPLv3).",
+      "id": "hh-grimlight",
+      "title": "GRIMLIGHT: The Hollow Bell",
+      "platform": "GBA",
+      "cover": "https://hh3.gbdev.io/static/database-gba/entries/grimlight/title.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gba/entries/grimlight/grimlight-v14.gba",
+      "fileName": "grimlight-v14.gba",
+      "size": "51 KB",
+      "region": "World",
+      "genre": "Puzzle / Horror",
+      "description": "A turn-based gothic puzzle game for the Game Boy Advance. On Halloween night, the Hollow Bell of Grimlight Manor tolls for the dead - and something has stolen the manor's soul relics. You are the last lantern-keeper: cross 30 rooms in six chapters, from the manor, crypt, and belfry down to the Deep Bell, the Ember Deep, and the Molten Choir, recover every… — Homebrew by retroromrunner, free open-source license (MIT). Source: https://github.com/retroromrunner/grimlight",
       "screenshots": [
-        "https://raw.githubusercontent.com/pinobatch/thwaite-nes/master/docs/manual_ingame.png",
-        "https://raw.githubusercontent.com/pinobatch/thwaite-nes/master/docs/manual_practice.png"
+        "https://hh3.gbdev.io/static/database-gba/entries/grimlight/title.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/grimlight/gameplay-manor.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/grimlight/gameplay-belfry.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/grimlight/gameplay-deepbell.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/grimlight/gameplay-emberdeep.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/grimlight/gameplay-moltenchoir.png"
       ]
     },
     {
-      "id": "libbet", "title": "Libbet and the Magic Floor", "platform": "GB",
-      "cover": "https://raw.githubusercontent.com/pinobatch/libbet/master/07-biggar/Libbet-repocard.png",
-      "downloadUrl": "https://github.com/pinobatch/libbet/releases/download/v0.08/libbet.gb",
-      "fileName": "ELEVRAL Switch NSP BASE GAME.nsp", "size": "565 MB", "region": "USA, Europe", "genre": "", "rating": 4.5, "downloads": 1200,
-      "description": "Roll across every tile of the magic floor without getting stuck. A puzzle game for Game Boy by Damian Yerrick (zlib licence).",
-      "screenshots": ["https://raw.githubusercontent.com/pinobatch/libbet/master/07-biggar/Libbet-repocard.png"]
+      "id": "hh-gbatris",
+      "title": "GBAtris",
+      "platform": "GBA",
+      "cover": "https://hh3.gbdev.io/static/database-gba/entries/gbatris/gameplay.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gba/entries/gbatris/gbatris.gba",
+      "fileName": "gbatris.gba",
+      "size": "2.2 MB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "A classic-style falling block puzzle game. It shares some code with the author's earlier terminal game, termtris, and keeps a high score table with name entry. The background music is a short loop from Greig Stewart's laser harp performance of Korobeiniki. Controls: D-pad left/right moves the block, D-pad down makes it fall faster, B or D-pad up drops it… — Homebrew by undefined, free open-source license (GPL-3.0+). Source: https://github.com/jtsiomb/gbatris",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gba/entries/gbatris/gameplay.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/gbatris/hardware.jpg"
+      ]
     },
     {
-      "id": "ELEVRAL", "title": "ELEVRAL", "platform": "PSP", 
-      "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSed_rOsXJCN-KT5rBg1o6N4-kZrFVbQeKZFQ6JIIcM3A&s",
-      "downloadUrl": "https://download1529.mediafire.com/35d1ub1aacjgd35Ual0SYzt0kix6CiwijbjTSoqCT-Nd7KERvdg3-8fE7rLlGcLaL72ys-JKLTzuRItoGXDfzPU311mvyXOKAcdTkd5yG_rXQs9lyl6J38yVCLMzL5DvisbIgOKhdDVEPx7bN6oDAzc62eC_VGt3Ol8HU8WlBOg8AQ/141jfvmqf0m7beg/ELEVRAL+Switch+NSP+BASE+GAME.rar",
-      "fileName": "ELEVRAL Switch NSP BASE GAME.nsp", "size": "565 MB", "region": "USA, Europe", "genre": "", "rating": 4.5, "downloads": 1200,
-      "description": "ELEVRAL is a fluid first-person archery game that combines precise fighting with fast movement in a gorgeously rendered, suspended universe. As they battle aggressive drones and adaptable AI adversaries, players dash, vault, and chain momentum through difficult stages. With a complex, multi-layered score system intended for mastery and replayability, the game's primary loop rewards quick completion times and audacious long-range shots.", "screenshots": ["https://romshq.com/uploads/screenshots/03-2026/elevral-switch-rom-nspxci-download-play-romshq-1-1774346294-6u814s.webp", "https://romshq.com/uploads/screenshots/03-2026/elevral-switch-rom-nspxci-download-play-romshq-2-1774346294-Dv26Ch.webp"], "featured": false
+      "id": "hh-breadmakesyoufull_gbadev-containers",
+      "title": "GBADEV Containers",
+      "platform": "GBA",
+      "cover": "https://hh3.gbdev.io/static/database-gba/entries/breadmakesyoufull_gbadev-containers/cover.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gba/entries/breadmakesyoufull_gbadev-containers/files/gbadev-containers_jam.gba",
+      "fileName": "gbadev-containers_jam.gba",
+      "size": "2.5 MB",
+      "region": "World",
+      "genre": "Educational",
+      "description": "GBADEV Containers. — Homebrew by BreadMakesYouFull, free open-source license (Zlib). Source: https://github.com/BreadMakesYouFull/gbadev-containers",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gba/entries/breadmakesyoufull_gbadev-containers/cover.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/breadmakesyoufull_gbadev-containers/screenshots/fq5C4v.jpg",
+        "https://hh3.gbdev.io/static/database-gba/entries/breadmakesyoufull_gbadev-containers/screenshots/r1Xhmu.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/breadmakesyoufull_gbadev-containers/screenshots/UCHUBe.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/breadmakesyoufull_gbadev-containers/screenshots/t2BqBkfJ.gif"
+      ]
     },
     {
-      "id": "ps1-game-1", "title": "PS1 game name", "platform": "PS1", "cover": "",
-      "downloadUrl": "https://example.com/files/ps1-game-1.zip",
-      "size": "450 MB", "region": "US", "genre": "Action", "rating": 4.2, "downloads": 5400,
-      "description": "Zip with .cue + .bin inside: the app opens the .cue automatically."
+      "id": "hh-origamiscienceguy_galactic-quest",
+      "title": "Galactic Quest",
+      "platform": "GBA",
+      "cover": "https://hh3.gbdev.io/static/database-gba/entries/origamiscienceguy_galactic-quest/cover.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gba/entries/origamiscienceguy_galactic-quest/files/Galactic_Quest_jam.gba",
+      "fileName": "Galactic_Quest_jam.gba",
+      "size": "2.6 MB",
+      "region": "World",
+      "genre": "Strategy",
+      "description": "Galactic Quest. — Homebrew by origamiscienceguy, free open-source license (GPL-3.0). Source: https://github.com/origamiscienceguy/Galactic_Quest",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gba/entries/origamiscienceguy_galactic-quest/cover.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/origamiscienceguy_galactic-quest/screenshots/mVM6nJ.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/origamiscienceguy_galactic-quest/screenshots/t2BNl4p5.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/origamiscienceguy_galactic-quest/screenshots/t2Bint22.png"
+      ]
     },
     {
-      "id": "snes-game-1", "title": "SNES game name", "platform": "SNES",
-      "cover": "https://example.com/covers/snes-game-1.png",
-      "downloadUrl": "https://example.com/files/snes-game-1.sfc",
-      "size": "2 MB", "genre": "Platformer", "rating": 4.8, "downloads": 8800
+      "id": "hh-piugba",
+      "title": "piuGBA (demo)",
+      "platform": "GBA",
+      "cover": "https://hh3.gbdev.io/static/database-gba/entries/piugba/cover.gif",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gba/entries/piugba/piuGBA_v1.10.0_demo.gba",
+      "fileName": "piuGBA_v1.10.0_demo.gba",
+      "size": "6.3 MB",
+      "region": "World",
+      "genre": "Action",
+      "description": "A Pump It Up simulator for the GBA that plays SSC charts from StepMania — Homebrew by Afska, free open-source license (MIT). Source: https://github.com/afska/piugba",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gba/entries/piugba/cover.gif",
+        "https://hh3.gbdev.io/static/database-gba/entries/piugba/1.gif",
+        "https://hh3.gbdev.io/static/database-gba/entries/piugba/2.gif",
+        "https://hh3.gbdev.io/static/database-gba/entries/piugba/3.gif",
+        "https://hh3.gbdev.io/static/database-gba/entries/piugba/4.gif",
+        "https://hh3.gbdev.io/static/database-gba/entries/piugba/5.gif"
+      ]
     },
     {
-      "id": "gba-game-1", "title": "GBA game name", "platform": "GBA",
-      "cover": "https://example.com/covers/gba-game-1.png",
-      "downloadUrl": "https://example.com/files/gba-game-1.gba",
-      "size": "16 MB", "genre": "RPG", "downloads": 3100
+      "id": "hh-apotris",
+      "title": "Apotris",
+      "platform": "GBA",
+      "cover": "https://hh3.gbdev.io/static/database-gba/entries/apotris/cover.gif",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gba/entries/apotris/Apotris.gba",
+      "fileName": "Apotris.gba",
+      "size": "4 MB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "A Block Stacking Game for the GBA — Homebrew by akouzoukos, free open-source license (GPL-3.0). Source: https://gitea.com/akouzoukos/apotris",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gba/entries/apotris/cover.gif",
+        "https://hh3.gbdev.io/static/database-gba/entries/apotris/demo1.gif",
+        "https://hh3.gbdev.io/static/database-gba/entries/apotris/demo2.gif",
+        "https://hh3.gbdev.io/static/database-gba/entries/apotris/demo3.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/apotris/demo4.png"
+      ]
     },
     {
-      "id": "nes-game-1", "title": "NES game name", "platform": "NES",
-      "cover": "https://example.com/covers/nes-game-1.png",
-      "downloadUrl": "https://example.com/files/nes-game-1.nes",
-      "size": "256 KB", "genre": "Arcade"
+      "id": "hh-attack-on-voxelburg",
+      "title": "Attack on Voxelburg",
+      "platform": "GBA",
+      "cover": "https://hh3.gbdev.io/static/database-gba/entries/attack-on-voxelburg/cover.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gba/entries/attack-on-voxelburg/voxelburg_jam.gba",
+      "fileName": "voxelburg_jam.gba",
+      "size": "808 KB",
+      "region": "World",
+      "genre": "Action",
+      "description": "GameBoy Advance terrain shooter game for the gbajam22 — Homebrew by nuclear, free open-source license (GPL-3.0+). Source: https://github.com/MutantStargoat/voxelburg",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gba/entries/attack-on-voxelburg/cover.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/attack-on-voxelburg/LZEDoI.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/attack-on-voxelburg/R2B3RA.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/attack-on-voxelburg/Mji6hR.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/attack-on-voxelburg/12BODLJ.png"
+      ]
     },
     {
-      "id": "gb-game-1", "title": "Game Boy game name", "platform": "GB",
-      "cover": "https://example.com/covers/gb-game-1.png",
-      "downloadUrl": "https://example.com/files/gb-game-1.gb",
-      "size": "512 KB", "genre": "Puzzle"
+      "id": "hh-solar-guard",
+      "title": "Solar Guard",
+      "platform": "GBA",
+      "cover": "https://hh3.gbdev.io/static/database-gba/entries/solar-guard/cover.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gba/entries/solar-guard/Solar_Guard_GBA_JAM_2021.gba",
+      "fileName": "Solar_Guard_GBA_JAM_2021.gba",
+      "size": "4.1 MB",
+      "region": "World",
+      "genre": "Shooter / Action",
+      "description": "A homebrew Game Boy Advance game made for GBA Jam 2021. — Homebrew by Deft Spade, free open-source license (GPL-3.0). Source: https://github.com/Deft-Spade/Solar-Guard",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gba/entries/solar-guard/cover.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/solar-guard/cVkpdp.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/solar-guard/xxBs3H.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/solar-guard/8tfXaP.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/solar-guard/war4Ay.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/solar-guard/0dnIBl.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/solar-guard/rrP5dt.png"
+      ]
     },
     {
-      "id": "ps2-game-1", "title": "PS2 game name", "platform": "PS2",
-      "cover": "https://example.com/covers/ps2-game-1.jpg",
-      "downloadUrl": "https://example.com/files/ps2-game-1.iso",
-      "size": "3.2 GB", "genre": "Sports",
-      "description": "PS2 games download to the library and open in an installed PS2 emulator app."
+      "id": "hh-meteorain-gba-jam-2021",
+      "title": "MeteoRain (GBA Jam 2021)",
+      "platform": "GBA",
+      "cover": "https://hh3.gbdev.io/static/database-gba/entries/meteorain-gba-jam-2021/cover.gif",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gba/entries/meteorain-gba-jam-2021/MeteoRain.gba",
+      "fileName": "MeteoRain.gba",
+      "size": "1.6 MB",
+      "region": "World",
+      "genre": "Action",
+      "description": "MeteoRain (GBA Jam 2021). — Homebrew by Dr. Ludos, free open-source license (MIT). Source: https://github.com/drludos/meteorain-gba",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gba/entries/meteorain-gba-jam-2021/cover.gif",
+        "https://hh3.gbdev.io/static/database-gba/entries/meteorain-gba-jam-2021/cNaRyT.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/meteorain-gba-jam-2021/m9CL2Bv.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/meteorain-gba-jam-2021/YRJKMp.png"
+      ]
+    },
+    {
+      "id": "hh-the-purple-night",
+      "title": "The purple night",
+      "platform": "GBA",
+      "cover": "https://hh3.gbdev.io/static/database-gba/entries/the-purple-night/1.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gba/entries/the-purple-night/the-purple-night.gba",
+      "fileName": "the-purple-night.gba",
+      "size": "8 MB",
+      "region": "World",
+      "genre": "Platform",
+      "description": "The purple night. — Homebrew by Corwin Kuiper and Gwilym Kuiper, with music by Sam Williams, free open-source license (MPL-2.0). Source: https://github.com/agbrs/agb/tree/master/examples/the-purple-night",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gba/entries/the-purple-night/1.png"
+      ]
+    },
+    {
+      "id": "hh-the-hat-chooses-the-wizard",
+      "title": "The Hat Chooses the Wizard",
+      "platform": "GBA",
+      "cover": "https://hh3.gbdev.io/static/database-gba/entries/the-hat-chooses-the-wizard/1.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gba/entries/the-hat-chooses-the-wizard/the-hat-chooses-the-wizard.gba",
+      "fileName": "the-hat-chooses-the-wizard.gba",
+      "size": "2 MB",
+      "region": "World",
+      "genre": "Platform",
+      "description": "The Hat Chooses the Wizard. — Homebrew by Corwin Kuiper and Gwilym Kuiper, free open-source license (MPL-2.0). Source: https://github.com/agbrs/agb/tree/master/examples/the-hat-chooses-the-wizard",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gba/entries/the-hat-chooses-the-wizard/1.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/the-hat-chooses-the-wizard/2.png"
+      ]
+    },
+    {
+      "id": "hh-ucity-advance",
+      "title": "uCity Advance",
+      "platform": "GBA",
+      "cover": "https://hh3.gbdev.io/static/database-gba/entries/ucity-advance/screenshot-0.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gba/entries/ucity-advance/ucity-advance-v1.0.1.gba",
+      "fileName": "ucity-advance-v1.0.1.gba",
+      "size": "1.8 MB",
+      "region": "World",
+      "genre": "RPG / Adventure",
+      "description": "uCity Advance. — Homebrew by AntonioND, free open-source license (GPL-3.0+). Source: https://github.com/AntonioND/ucity-advance",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gba/entries/ucity-advance/screenshot-0.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/ucity-advance/screenshot-1.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/ucity-advance/screenshot-2.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/ucity-advance/screenshot-3.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/ucity-advance/screenshot-4.png"
+      ]
+    },
+    {
+      "id": "hh-skyland",
+      "title": "Skyland",
+      "platform": "GBA",
+      "cover": "https://hh3.gbdev.io/static/database-gba/entries/skyland/windmill.gif",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gba/entries/skyland/Skyland.gba",
+      "fileName": "Skyland.gba",
+      "size": "23.6 MB",
+      "region": "World",
+      "genre": "RPG / Adventure",
+      "description": "Skyland. — Homebrew by evanbowman, free open-source license (MPL-2.0). Source: https://github.com/evanbowman/skyland",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gba/entries/skyland/windmill.gif",
+        "https://hh3.gbdev.io/static/database-gba/entries/skyland/timeline_targetting.png",
+        "https://hh3.gbdev.io/static/database-gba/entries/skyland/screenshot-1.png"
+      ]
+    },
+    {
+      "id": "ucity",
+      "title": "µCity",
+      "platform": "GBC",
+      "cover": "https://raw.githubusercontent.com/AntonioND/ucity/master/screenshot.png",
+      "downloadUrl": "https://github.com/AntonioND/ucity/releases/download/v1.3/ucity.gbc",
+      "fileName": "ucity.gbc",
+      "size": "128 KB",
+      "region": "World",
+      "genre": "City builder",
+      "description": "Build and manage your own city: zone land, lay roads and power lines, and keep your citizens happy through disasters. Open-source homebrew by Antonio Niño Díaz (GPLv3).",
+      "screenshots": [
+        "https://raw.githubusercontent.com/AntonioND/ucity/master/screenshot.png"
+      ]
+    },
+    {
+      "id": "hh-gbhack",
+      "title": "GBHack",
+      "platform": "GBC",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/gbhack/cover.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/gbhack/gbhack.gbc",
+      "fileName": "gbhack.gbc",
+      "size": "256 KB",
+      "region": "World",
+      "genre": "RPG",
+      "description": "A roguelike dungeon crawler for the Game Boy Color inspired by NetHack. Descend 15 procedurally generated dungeon levels through permadeath, unidentified items, hunger, pets, shops, and traps to retrieve the Amulet of Yendor. Runs on original GBC hardware. Written in C with GBDK and generated with Claude Code. — Homebrew by statico, free open-source license (MIT). Source: https://github.com/statico/gbhack",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/gbhack/cover.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/gbhack/screenshot-1.png"
+      ]
+    },
+    {
+      "id": "hh-trabant",
+      "title": "Trabant",
+      "platform": "GBC",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/trabant/cover.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/trabant/Trabant_1_3.gbc",
+      "fileName": "Trabant_1_3.gbc",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Simulation",
+      "description": "Trabant. — Homebrew by NotImplementedLife, free open-source license (GPL-3.0). Source: https://github.com/NotImplementedLife/Trabant",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/trabant/cover.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/trabant/GZRy2FB.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/trabant/Wr2BuoJ.png"
+      ]
+    },
+    {
+      "id": "hh-postie",
+      "title": "Postie",
+      "platform": "GBC",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/postie/cover.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/postie/Postie-1.1.gbc",
+      "fileName": "Postie-1.1.gbc",
+      "size": "256 KB",
+      "region": "World",
+      "genre": "Platform",
+      "description": "Postie. — Homebrew by invertedHat, free open-source license (MIT). Source: https://github.com/inverted-hat/postie",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/postie/cover.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/postie/SuLxOk.gif",
+        "https://hh3.gbdev.io/static/database-gb/entries/postie/1OGZ2F2.gif",
+        "https://hh3.gbdev.io/static/database-gb/entries/postie/7yer4m.gif"
+      ]
+    },
+    {
+      "id": "hh-a-slime-travel",
+      "title": "A Slime Travel",
+      "platform": "GBC",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/a-slime-travel/aslimetravel0.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/a-slime-travel/aslimetravel.gbc",
+      "fileName": "aslimetravel.gbc",
+      "size": "256 KB",
+      "region": "World",
+      "genre": "Platform",
+      "description": "A Slime Travel. — Homebrew by Dribble Studios, free open-source license (Zlib).",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/a-slime-travel/aslimetravel0.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/a-slime-travel/aslimetravel1.bmp",
+        "https://hh3.gbdev.io/static/database-gb/entries/a-slime-travel/aslimetravel2.bmp"
+      ]
+    },
+    {
+      "id": "hh-escape-obliterizer-dx",
+      "title": "Escape Obliterizer Deluxe",
+      "platform": "GBC",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/escape-obliterizer-dx/ESCAPE_OBLITERIZER_DX.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/escape-obliterizer-dx/ESCAPE_OBLITERIZER_DX.gb",
+      "fileName": "ESCAPE_OBLITERIZER_DX.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Escape Obliterizer Deluxe. — Homebrew by João Godinho, free open-source license (GPL-3.0). Source: https://github.com/jcnmsg/escape-obliterizer-gbc",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/escape-obliterizer-dx/ESCAPE_OBLITERIZER_DX.png"
+      ]
+    },
+    {
+      "id": "hh-flooder",
+      "title": "Flooder",
+      "platform": "GBC",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/flooder/1.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/flooder/flooder.gb",
+      "fileName": "flooder.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "Can you flood the entire screen with a single color in less than 25 moves? Test your wits with this fun puzzle game. — Homebrew by Oliver Balfour, free open-source license (MIT). Source: https://github.com/Obalfour/Flooder",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/flooder/1.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/flooder/2.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/flooder/3.png"
+      ]
+    },
+    {
+      "id": "hh-europa-rescue",
+      "title": "Europa rescue!",
+      "platform": "GBC",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/europa-rescue/spaceship.jpg",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/europa-rescue/Europa%20Rescue.gbc",
+      "fileName": "Europa Rescue.gbc",
+      "size": "1 MB",
+      "region": "World",
+      "genre": "Puzzle / Adventure",
+      "description": "Repair a defunct space station. Single-handedly. — Homebrew by godai / Gniazdo Światów, free open-source license (CC-BY-SA 4.0). Source: https://github.com/godai78/europa",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/europa-rescue/spaceship.jpg",
+        "https://hh3.gbdev.io/static/database-gb/entries/europa-rescue/panels.jpg"
+      ]
+    },
+    {
+      "id": "hh-labirinth",
+      "title": "Labirinth",
+      "platform": "GBC",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/labirinth/potatoes.jpg",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/labirinth/Labirinth.gbc",
+      "fileName": "Labirinth.gbc",
+      "size": "512 KB",
+      "region": "World",
+      "genre": "RPG / Adventure",
+      "description": "Lost in a strange world, proceed by helping the poeple you meet on your way — Homebrew by godai / Gniazdo Światów, free open-source license (CC-BY-SA 4.0). Source: https://github.com/godai78/labirinth",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/labirinth/potatoes.jpg",
+        "https://hh3.gbdev.io/static/database-gb/entries/labirinth/town.jpg"
+      ]
+    },
+    {
+      "id": "hh-rebound",
+      "title": "Rebound",
+      "platform": "GBC",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/rebound/reb.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/rebound/Rebound.gbc",
+      "fileName": "Rebound.gbc",
+      "size": "128 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Rebound. — Homebrew by DevEd, free open-source license (MIT). Source: https://github.com/DevEd2/ReboundGB/",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/rebound/reb.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/rebound/hjjY3s.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/rebound/mev1Pw.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/rebound/FZSTQ4.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/rebound/DScOgK.png"
+      ]
+    },
+    {
+      "id": "hh-deep-scan",
+      "title": "Deep Scan for GBC",
+      "platform": "GBC",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/deep-scan/dscan-0.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/deep-scan/dscan.gb",
+      "fileName": "dscan.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Deep Scan for GBC. — Homebrew by TeamKNOx, free open-source license (MIT). Source: https://gitlab.com/teamknox/gbcdeepscan",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/deep-scan/dscan-0.png"
+      ]
+    },
+    {
+      "id": "hh-gunpey",
+      "title": "Namihey",
+      "platform": "GBC",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/gunpey/namihey-0.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/gunpey/namihey.gb",
+      "fileName": "namihey.gb",
+      "size": "64 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Namihey. — Homebrew by TeamKNOx, free open-source license (MIT). Source: https://gitlab.com/teamknox/gbcnamihey",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/gunpey/namihey-0.png"
+      ]
+    },
+    {
+      "id": "hh-aevilia",
+      "title": "Aevilia",
+      "platform": "GBC",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/aevilia/aevilia1.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/aevilia/aevilia.gbc",
+      "fileName": "aevilia.gbc",
+      "size": "128 KB",
+      "region": "World",
+      "genre": "RPG",
+      "description": "Aevilia. — Homebrew by ISSOtm, Kai, Parzival, Charmy, free open-source license (Apache-2.0). Source: https://github.com/ISSOtm/Aevilia-GB",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/aevilia/aevilia1.png"
+      ]
+    },
+    {
+      "id": "hh-airaki",
+      "title": "Airaki",
+      "platform": "GBC",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/airaki/screenshot.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/airaki/airaki.gb",
+      "fileName": "airaki.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "RPG / Puzzle",
+      "description": "Airaki. — Homebrew by furrtek, free open-source license (GPL-3.0+). Source: https://github.com/furrtek/Airaki",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/airaki/screenshot.png"
+      ]
+    },
+    {
+      "id": "hh-geometrix",
+      "title": "Geometrix",
+      "platform": "GBC",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/geometrix/screenshot01.bmp",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/geometrix/geometrix.gbc",
+      "fileName": "geometrix.gbc",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "Geometrix. — Homebrew by AntonioND, free open-source license (GPL-3.0+). Source: https://github.com/AntonioND/geometrix",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/geometrix/screenshot01.bmp",
+        "https://hh3.gbdev.io/static/database-gb/entries/geometrix/screenshot02.bmp"
+      ]
+    },
+    {
+      "id": "hh-pocket-dragster",
+      "title": "Pocket Dragster",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/pocket-dragster/title.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/pocket-dragster/PocketDragster.gb",
+      "fileName": "PocketDragster.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Racing / Sports",
+      "description": "A quarter-mile drag race for the original Game Boy, inspired by the LED handheld racing games of the early 1980s. You pick one of four car classes (Stock, Pro Mod, Funny and Top Fuel), start the engine, wait for the starting lights and launch on green. You then shift through four gears using the tachometer and the engine sound: shifting too early loses time… — Homebrew by Jaensche, free open-source license (GPL-3.0). Source: https://github.com/Jaensche/PocketDragster",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/pocket-dragster/title.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/pocket-dragster/new-best.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/pocket-dragster/blown.png"
+      ]
+    },
+    {
+      "id": "hh-waternet",
+      "title": "Waternet",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/waternet/title_gbc.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/waternet/waternet.gbc",
+      "fileName": "waternet.gbc",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "A pipe-connecting puzzle game based on the Net and Netslide puzzles from Simon Tatham's Portable Puzzle Collection. In every mode the goal is to connect all the pipes so that water can flow through them from the source. There are three game modes: Rotate, where each pipe is turned in place; Slide, where whole rows and columns are shifted using the arrows… — Homebrew by undefined, free open-source license (MIT). Source: https://github.com/joyrider3774/waternet",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/waternet/title_gbc.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/waternet/mode_select.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/waternet/rotate_gbc.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/waternet/title_dmg.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/waternet/slide_dmg.png"
+      ]
+    },
+    {
+      "id": "hh-maxpirateeb",
+      "title": "Max Pirate Extra Boom",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/maxpirateeb/cover.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/maxpirateeb/maxpirateeb.gb",
+      "fileName": "maxpirateeb.gb",
+      "size": "64 KB",
+      "region": "World",
+      "genre": "Action",
+      "description": "Updated re-release for the original game. Smash zombies with your anchor and your cannon Bessie. Made with GBDK-2020. — Homebrew by Lemmy Hawkins, free open-source license (MIT). Source: https://github.com/MWehrstedt/MaxPirateExtra",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/maxpirateeb/cover.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/maxpirateeb/crows-extra-1.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/maxpirateeb/crows-extra-2.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/maxpirateeb/crows-extra-3.png"
+      ]
+    },
+    {
+      "id": "hh-zone-booth_pizza-palace",
+      "title": "Pizza Palace",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/zone-booth_pizza-palace/cover.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/zone-booth_pizza-palace/files/pizza_palace.gb",
+      "fileName": "pizza_palace.gb",
+      "size": "256 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Pizza Palace. — Homebrew by Zone Booth, free open-source license (GPL-3.0). Source: https://github.com/kinostl/Pizza-Palace",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/zone-booth_pizza-palace/cover.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/zone-booth_pizza-palace/screenshots/RVN4NR.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/zone-booth_pizza-palace/screenshots/x215uu.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/zone-booth_pizza-palace/screenshots/RMPm2BH.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/zone-booth_pizza-palace/screenshots/8RUBKt.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/zone-booth_pizza-palace/screenshots/QnkW2Bi.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/zone-booth_pizza-palace/screenshots/RFx8gn.png"
+      ]
+    },
+    {
+      "id": "hh-rex-runner-gb",
+      "title": "Rex Runner GB",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/rex-runner-gb/screenshot_00.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/rex-runner-gb/rex-runner.gb",
+      "fileName": "rex-runner.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Platform",
+      "description": "A clone of Google Chrome's popular game built for the Game Boy — Homebrew by The Void, free open-source license (MIT). Source: https://github.com/etdv-thevoid/rex-runner-gb",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/rex-runner-gb/screenshot_00.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/rex-runner-gb/screenshot_01.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/rex-runner-gb/screenshot_02.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/rex-runner-gb/screenshot_03.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/rex-runner-gb/screenshot_04.png"
+      ]
+    },
+    {
+      "id": "hh-bit_bang",
+      "title": "Bit Bang",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/bit_bang/bit_bang_logo.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/bit_bang/bit_bang.gb",
+      "fileName": "bit_bang.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "A numbers game — Homebrew by StudioGuma, free open-source license (GPL-3.0+, assets CC-BY-SA-4.0). Source: https://github.com/StudioGuma/bit_bang",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/bit_bang/bit_bang_logo.png"
+      ]
+    },
+    {
+      "id": "hh-game_boy_of_life",
+      "title": "Game (Boy) of Life",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/game_boy_of_life/cover_image.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/game_boy_of_life/life.gb",
+      "fileName": "life.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Port of Conway's Game of Life — Homebrew by StudioGuma, free open-source license (GPL-3.0+, assets CC-BY-SA-4.0). Source: https://github.com/StudioGuma/game_boy_of_life",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/game_boy_of_life/cover_image.png"
+      ]
+    },
+    {
+      "id": "hh-maxpirate",
+      "title": "Max Pirate",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/maxpirate/cover.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/maxpirate/maxpirate.gb",
+      "fileName": "maxpirate.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Action",
+      "description": "A small action game. Smash zombies with your anchor and your cannon Bessie. Made with GBDK-2020. — Homebrew by Lemmy Hawkins, free open-source license (MIT). Source: https://github.com/MWehrstedt/MaxPirate",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/maxpirate/cover.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/maxpirate/screen1.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/maxpirate/screen2.png"
+      ]
+    },
+    {
+      "id": "hh-gbccardgame",
+      "title": "Pelmanism",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/gbccardgame/pelmanism-0.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/gbccardgame/pelmanism.gb",
+      "fileName": "pelmanism.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Pelmanism. — Homebrew by TeamKNOx, free open-source license (MIT). Source: https://gitlab.com/teamknox/gbccardgame",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/gbccardgame/pelmanism-0.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/gbccardgame/pelmanism-1.png"
+      ]
+    },
+    {
+      "id": "hh-5-mazes-master-levels",
+      "title": "5 mazes: Master levels",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/5-mazes-master-levels/5_mazes_master_levels.jpg",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/5-mazes-master-levels/5%20mazes%20Master%20levels.gb",
+      "fileName": "5 mazes Master levels.gb",
+      "size": "512 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "Help Alice get the ultimate set of largest mazes! — Homebrew by godai / Gniazdo Światów, free open-source license (CC-BY-SA 4.0). Source: https://github.com/godai78/5-mazes-Master-levels",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/5-mazes-master-levels/5_mazes_master_levels.jpg",
+        "https://hh3.gbdev.io/static/database-gb/entries/5-mazes-master-levels/5_mazes_master_levels_cover.png"
+      ]
+    },
+    {
+      "id": "hh-brekstascat",
+      "title": "Breksta's Cat",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/brekstascat/cover.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/brekstascat/brekstascat_1_3.gb",
+      "fileName": "brekstascat_1_3.gb",
+      "size": "128 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "Breksta's Cat. — Homebrew by NotImplementedLife, free open-source license (MIT). Source: https://github.com/NotImplementedLife/brekstascat",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/brekstascat/cover.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/brekstascat/V2XmLk.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/brekstascat/gg0dQS.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/brekstascat/OeYhqb.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/brekstascat/S2pwzm.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/brekstascat/djVsbZ.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/brekstascat/lbchBt.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/brekstascat/NYS9X1.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/brekstascat/WTTYum.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/brekstascat/1pkjL3.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/brekstascat/JGupmx.png"
+      ]
+    },
+    {
+      "id": "hh-alien-invasion",
+      "title": "Alien Invasion",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/alien-invasion/cover.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/alien-invasion/Alien-Invasion.gb",
+      "fileName": "Alien-Invasion.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Action",
+      "description": "Save the earth from an Alien Invasion in this Game Boy game. — Homebrew by FerrantePescara, free open-source license (GPL-3.0). Source: https://github.com/NiliusJulius/Alien-Invasion",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/alien-invasion/cover.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/alien-invasion/JVXuZ0.png"
+      ]
+    },
+    {
+      "id": "hh-dusky-dungeon",
+      "title": "Dusky Dungeon",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/dusky-dungeon/cover.gif",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/dusky-dungeon/DuskyDungeon-0.1.0.gb",
+      "fileName": "DuskyDungeon-0.1.0.gb",
+      "size": "256 KB",
+      "region": "World",
+      "genre": "Action",
+      "description": "Dusky Dungeon is a simple Dungeon Crawler for the Game Boy (Color) — Homebrew by invertedHat, free open-source license (MIT). Source: https://github.com/inverted-hat/duskyDungeon",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/dusky-dungeon/cover.gif",
+        "https://hh3.gbdev.io/static/database-gb/entries/dusky-dungeon/lODJLi.gif",
+        "https://hh3.gbdev.io/static/database-gb/entries/dusky-dungeon/XQmvOv.gif",
+        "https://hh3.gbdev.io/static/database-gb/entries/dusky-dungeon/g2F312Bf.gif",
+        "https://hh3.gbdev.io/static/database-gb/entries/dusky-dungeon/V76nHE.gif"
+      ]
+    },
+    {
+      "id": "hh-wyrmhole",
+      "title": "WYRMHOLE",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/wyrmhole/cover.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/wyrmhole/Wyrmhole.gb",
+      "fileName": "Wyrmhole.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Shooter",
+      "description": "A fast-paced tunnel shooter for Game Boy — Homebrew by quinnp, free open-source license (MIT). Source: https://github.com/QuinnPainter/Wyrmhole",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/wyrmhole/cover.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/wyrmhole/3CzsYl.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/wyrmhole/QM4jhv.png"
+      ]
+    },
+    {
+      "id": "hh-gb-wordyl",
+      "title": "GB-Wordyl",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/gb-wordyl/1.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/gb-wordyl/GBWORDYL_0.85_en.gb",
+      "fileName": "GBWORDYL_0.85_en.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "GB-Wordyl. — Homebrew by bbbbbr, free open-source license (GPL-3.0). Source: https://github.com/bbbbbr/gb-wordle",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/gb-wordyl/1.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/gb-wordyl/2.png"
+      ]
+    },
+    {
+      "id": "hh-crossconnect",
+      "title": "CrossConnect",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/crossconnect/title.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/crossconnect/CrossConnect.gbc",
+      "fileName": "CrossConnect.gbc",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "CrossConnect. — Homebrew by quinnp, free open-source license (MIT). Source: https://github.com/QuinnPainter/CrossConnect",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/crossconnect/title.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/crossconnect/gamecgb.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/crossconnect/gamedmg.png"
+      ]
+    },
+    {
+      "id": "hh-rex-run-v1-0",
+      "title": "Rex Run",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/rex-run-v1-0/rex-run-v1.0.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/rex-run-v1-0/rex-run-v1.0.gb",
+      "fileName": "rex-run-v1.0.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Rex Run. — Homebrew by el_seyf, free open-source license (GPL-3.0). Source: https://github.com/elseyf/rex-run-gb",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/rex-run-v1-0/rex-run-v1.0.png"
+      ]
+    },
+    {
+      "id": "hh-squishy-the-turtle",
+      "title": "Squishy the Turtle",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/squishy-the-turtle/squishy.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/squishy-the-turtle/squishy-magfest.gb",
+      "fileName": "squishy-magfest.gb",
+      "size": "128 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Squishy the Turtle. — Homebrew by Cppchriscpp, free open-source license (MIT). Source: https://github.com/potatolain/SquishyTheTurtle",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/squishy-the-turtle/squishy.png"
+      ]
+    },
+    {
+      "id": "hh-5-mazes",
+      "title": "5 mazes",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/5-mazes/5_mazes.jpg",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/5-mazes/5%20mazes.gb",
+      "fileName": "5 mazes.gb",
+      "size": "256 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "Help Alice get through mazes, each one larger and more difficult! — Homebrew by godai / Gniazdo Światów, free open-source license (CC-BY-SA 4.0). Source: https://github.com/godai78/5-Mazes",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/5-mazes/5_mazes.jpg",
+        "https://hh3.gbdev.io/static/database-gb/entries/5-mazes/5_mazes_cover.png"
+      ]
+    },
+    {
+      "id": "hh-5-more-mazes",
+      "title": "5 more mazes",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/5-more-mazes/5_more_mazes.jpg",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/5-more-mazes/5%20more%20mazes.gb",
+      "fileName": "5 more mazes.gb",
+      "size": "256 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "Help Alice get through mazes, each one larger and more difficult! — Homebrew by godai / Gniazdo Światów, free open-source license (CC-BY-SA 4.0). Source: https://github.com/godai78/5-more-mazes",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/5-more-mazes/5_more_mazes.jpg",
+        "https://hh3.gbdev.io/static/database-gb/entries/5-more-mazes/5_more_mazes_cover.png"
+      ]
+    },
+    {
+      "id": "hh-grub-glide",
+      "title": "Grub Glide",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/grub-glide/1.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/grub-glide/GrubGlide.gb",
+      "fileName": "GrubGlide.gb",
+      "size": "64 KB",
+      "region": "World",
+      "genre": "Action",
+      "description": "Grub Glide. — Homebrew by Ethan Hazel, free open-source license (Zlib). Source: https://github.com/Exetric/GrubGlide",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/grub-glide/1.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/grub-glide/2.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/grub-glide/3.png"
+      ]
+    },
+    {
+      "id": "hh-gb-corp",
+      "title": "GB Corp.",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/gb-corp/RlyOn7.gif",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/gb-corp/gbcorp.gb",
+      "fileName": "gbcorp.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "GB Corp.. — Homebrew by Dr. Ludos, free open-source license (MIT). Source: https://github.com/drludos/GBcorp",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/gb-corp/RlyOn7.gif",
+        "https://hh3.gbdev.io/static/database-gb/entries/gb-corp/Q_4GuS.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/gb-corp/_L0KJh.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/gb-corp/cSsMp2.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/gb-corp/pI1Fe0.png"
+      ]
+    },
+    {
+      "id": "hh-el-dueloroso",
+      "title": "El Dueloroso",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/el-dueloroso/b_JIo3.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/el-dueloroso/ElDueloroso.gb",
+      "fileName": "ElDueloroso.gb",
+      "size": "64 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "El Dueloroso. — Homebrew by Adrián JG, free open-source license (GPL-3.0). Source: https://github.com/ajgalan/el-dueloroso",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/el-dueloroso/b_JIo3.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/el-dueloroso/ADqjE1.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/el-dueloroso/bBaSkR.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/el-dueloroso/SA1%2Be2.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/el-dueloroso/QhNucE.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/el-dueloroso/HwOa05.png"
+      ]
+    },
+    {
+      "id": "hh-porklike-gb",
+      "title": "Porklike GB",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/porklike-gb/1oZHTl.gif",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/porklike-gb/porklike.gb",
+      "fileName": "porklike.gb",
+      "size": "64 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Porklike GB. — Homebrew by binji, free open-source license (MIT). Source: https://github.com/binji/porklike.gb",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/porklike-gb/1oZHTl.gif",
+        "https://hh3.gbdev.io/static/database-gb/entries/porklike-gb/Np31XD.gif",
+        "https://hh3.gbdev.io/static/database-gb/entries/porklike-gb/Px_bEh.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/porklike-gb/dgt2ME.gif"
+      ]
+    },
+    {
+      "id": "hh-corrib75",
+      "title": "<corrib75>",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/corrib75/hF1TSm.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/corrib75/corrib75.gb",
+      "fileName": "corrib75.gb",
+      "size": "128 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "<corrib75>. — Homebrew by gearfo, free open-source license (GPL-3.0). Source: https://github.com/gearoidfox/corrib75",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/corrib75/hF1TSm.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/corrib75/kN%2B9MK.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/corrib75/9Ntb4r.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/corrib75/WERJke.png"
+      ]
+    },
+    {
+      "id": "hh-renegade-rush",
+      "title": "Renegade Rush",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/renegade-rush/1.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/renegade-rush/RenegadeRush.gb",
+      "fileName": "RenegadeRush.gb",
+      "size": "64 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Renegade Rush. — Homebrew by quinnp, free open-source license (MIT). Source: https://github.com/QuinnPainter/Renegade-Rush",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/renegade-rush/1.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/renegade-rush/nnLM3%2B.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/renegade-rush/o6puoY.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/renegade-rush/iS2_Dv.png"
+      ]
+    },
+    {
+      "id": "hh-dawn-will-come",
+      "title": "Dawn Will Come",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/dawn-will-come/JOo2Kj.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/dawn-will-come/DawnWillCome.gb",
+      "fileName": "DawnWillCome.gb",
+      "size": "2 MB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Dawn Will Come. — Homebrew by eishiya, free open-source license (MIT / CC-BY-4.0 (Assets)). Source: https://github.com/eishiya/DawnWillCome",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/dawn-will-come/JOo2Kj.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/dawn-will-come/Zj4fsM.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/dawn-will-come/Zr7YbC.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/dawn-will-come/_F4nad.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/dawn-will-come/lkbPv1.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/dawn-will-come/utunq1.png"
+      ]
+    },
+    {
+      "id": "hh-sushi-nights",
+      "title": "Sushi Nights",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/sushi-nights/su.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/sushi-nights/SushiNights.gb",
+      "fileName": "SushiNights.gb",
+      "size": "128 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Sushi Nights. — Homebrew by Zalo, free open-source license (MIT). Source: https://github.com/Zal0/SushiNights",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/sushi-nights/su.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/sushi-nights/CVI9vW.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/sushi-nights/bGNAbw.gif"
+      ]
+    },
+    {
+      "id": "hh-shock-lobster",
+      "title": "Shock Lobster",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/shock-lobster/sh.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/shock-lobster/shocklobster.gb",
+      "fileName": "shocklobster.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Shock Lobster. — Homebrew by tbsp, free open-source license (ZLib). Source: https://github.com/tbsp/shock-lobster",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/shock-lobster/sh.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/shock-lobster/Ubg%2B0m.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/shock-lobster/k5Mb8Z.png"
+      ]
+    },
+    {
+      "id": "hh-big2small",
+      "title": "Big2Small",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/big2small/screenshot1.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/big2small/big2small.gb",
+      "fileName": "big2small.gb",
+      "size": "64 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "Big2Small. — Homebrew by mdsteele, free open-source license (GPL-3.0+). Source: https://github.com/mdsteele/big2small",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/big2small/screenshot1.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/big2small/screenshot2.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/big2small/screenshot3.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/big2small/screenshot4.png"
+      ]
+    },
+    {
+      "id": "hh-domination",
+      "title": "Domination",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/domination/domination-screenshot-1.bmp",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/domination/domination.gb",
+      "fileName": "domination.gb",
+      "size": "64 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "A player-vs-ai puzzle card game — Homebrew by Graham Coulby (IonicLimb), free open-source license (MIT). Source: https://github.com/gcoulby/Domination",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/domination/domination-screenshot-1.bmp",
+        "https://hh3.gbdev.io/static/database-gb/entries/domination/domination-screenshot-2.bmp",
+        "https://hh3.gbdev.io/static/database-gb/entries/domination/domination-screenshot-3.bmp",
+        "https://hh3.gbdev.io/static/database-gb/entries/domination/domination-screenshot-4.bmp"
+      ]
+    },
+    {
+      "id": "hh-jp",
+      "title": "JP",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/jp/jp-screenshot-1.bmp",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/jp/jp.gb",
+      "fileName": "jp.gb",
+      "size": "64 KB",
+      "region": "World",
+      "genre": "Platform",
+      "description": "A casual jumping platform game — Homebrew by Graham Coulby (IonicLimb), free open-source license (MIT). Source: https://github.com/gcoulby/JP",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/jp/jp-screenshot-1.bmp",
+        "https://hh3.gbdev.io/static/database-gb/entries/jp/jp-screenshot-2.bmp",
+        "https://hh3.gbdev.io/static/database-gb/entries/jp/jp-screenshot-3.bmp",
+        "https://hh3.gbdev.io/static/database-gb/entries/jp/jp-screenshot-4.bmp"
+      ]
+    },
+    {
+      "id": "hh-airplanz",
+      "title": "AIRPLANZ",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/airplanz/screenshot.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/airplanz/AIRPLANZ.gb",
+      "fileName": "AIRPLANZ.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "Battleship-like game for Gameboy written in Assembly — Homebrew by NotImplementedLife, free open-source license (GPL-3.0). Source: https://github.com/NotImplementedLife/AIRPLANZ",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/airplanz/screenshot.png"
+      ]
+    },
+    {
+      "id": "hh-crystal-lake",
+      "title": "Crystal Lake",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/crystal-lake/crystallake-1.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/crystal-lake/CrystalLake.gb",
+      "fileName": "CrystalLake.gb",
+      "size": "1 MB",
+      "region": "World",
+      "genre": "Puzzle / Action",
+      "description": "Crystal Lake. — Homebrew by VHVS, free open-source license (Zlib).",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/crystal-lake/crystallake-1.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/crystal-lake/crystallake-2.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/crystal-lake/crystallake-3.png"
+      ]
+    },
+    {
+      "id": "hh-libbet",
+      "title": "Libbet and the Magic Floor",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/libbet/libbet6x4.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/libbet/libbet.gb",
+      "fileName": "libbet.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "Libbet and the Magic Floor. — Homebrew by Damian Yerrick, free open-source license (Zlib). Source: https://github.com/pinobatch/libbet",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/libbet/libbet6x4.png"
+      ]
+    },
+    {
+      "id": "hh-madpews-battlegrounds",
+      "title": "madpews battlegrounds",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/madpews-battlegrounds/title.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/madpews-battlegrounds/battlegrounds.gb",
+      "fileName": "battlegrounds.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "A short game about cats throwing rocks in a backyard. — Homebrew by madpew, free open-source license (Unlicense, assets Unlicense). Source: https://github.com/madpew/hello-asm",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/madpews-battlegrounds/title.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/madpews-battlegrounds/game.png"
+      ]
+    },
+    {
+      "id": "hh-dashy-no-witch",
+      "title": "Dashy No Witch",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/dashy-no-witch/bgb00002.bmp",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/dashy-no-witch/DashyHalloween2019.gb",
+      "fileName": "DashyHalloween2019.gb",
+      "size": "64 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Dashy No Witch. — Homebrew by voxel, free open-source license (0BSD).",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/dashy-no-witch/bgb00002.bmp",
+        "https://hh3.gbdev.io/static/database-gb/entries/dashy-no-witch/bgb00003.bmp",
+        "https://hh3.gbdev.io/static/database-gb/entries/dashy-no-witch/bgb00004.bmp",
+        "https://hh3.gbdev.io/static/database-gb/entries/dashy-no-witch/bgb00005.bmp"
+      ]
+    },
+    {
+      "id": "hh-postbot",
+      "title": "PostBot",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/postbot/screenshot1.bmp",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/postbot/PostBot.gb",
+      "fileName": "PostBot.gb",
+      "size": "64 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "PostBot. — Homebrew by Tobias Rojahn, free open-source license (MIT). Source: https://github.com/MasterIV/PostBot",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/postbot/screenshot1.bmp",
+        "https://hh3.gbdev.io/static/database-gb/entries/postbot/screenshot2.bmp",
+        "https://hh3.gbdev.io/static/database-gb/entries/postbot/screenshot3.bmp"
+      ]
+    },
+    {
+      "id": "hh-carazu",
+      "title": "Carazu",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/carazu/screenshot01.bmp",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/carazu/carazu.gb",
+      "fileName": "carazu.gb",
+      "size": "256 KB",
+      "region": "World",
+      "genre": "Platform",
+      "description": "Carazu. — Homebrew by Martin Holtkamp, free open-source license (GPL-3.0+). Source: https://github.com/mholtkamp/carazu",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/carazu/screenshot01.bmp",
+        "https://hh3.gbdev.io/static/database-gb/entries/carazu/screenshot02.bmp"
+      ]
+    },
+    {
+      "id": "hh-snake",
+      "title": "Snake",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/snake/screenshot.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/snake/snake.gb",
+      "fileName": "snake.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Snake. — Homebrew by Yvar de Goffau, free open-source license (WTFPL-2.0). Source: https://github.com/Yvar-deGoffau/GBSnake",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/snake/screenshot.png"
+      ]
+    },
+    {
+      "id": "hh-plantboy",
+      "title": "PlantBoy",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/plantboy/screenshot01.bmp",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/plantboy/PlantBoy.gb",
+      "fileName": "PlantBoy.gb",
+      "size": "16 KB",
+      "region": "World",
+      "genre": "Action",
+      "description": "PlantBoy. — Homebrew by exezin, free open-source license (MIT). Source: https://github.com/exezin/PlantBoy",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/plantboy/screenshot01.bmp"
+      ]
+    },
+    {
+      "id": "hh-tobutobugirl",
+      "title": "Tobu Tobu Girl",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/tobutobugirl/screenshot1.bmp",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/tobutobugirl/tobu.gb",
+      "fileName": "tobu.gb",
+      "size": "256 KB",
+      "region": "World",
+      "genre": "Action",
+      "description": "Tobu Tobu Girl. — Homebrew by Tangram Games, free open-source license (MIT). Source: https://github.com/SimonLarsen/tobutobugirl",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/tobutobugirl/screenshot1.bmp"
+      ]
+    },
+    {
+      "id": "hh-tobutobugirldeluxe",
+      "title": "Tobu Tobu Girl Deluxe",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/tobutobugirldeluxe/1.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/tobutobugirldeluxe/tobudx.gb",
+      "fileName": "tobudx.gb",
+      "size": "256 KB",
+      "region": "World",
+      "genre": "Action",
+      "description": "Tobu Tobu Girl Deluxe. — Homebrew by Tangram Games, free open-source license (MIT). Source: https://github.com/SimonLarsen/tobutobugirl-dx",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/tobutobugirldeluxe/1.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/tobutobugirldeluxe/2.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/tobutobugirldeluxe/3.png"
+      ]
+    },
+    {
+      "id": "hh-2048gb",
+      "title": "2048gb",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/2048gb/1.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/2048gb/2048.gb",
+      "fileName": "2048.gb",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "2048gb. — Homebrew by Sanqui, free open-source license (Zlib). Source: https://github.com/Sanqui/2048-gb",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/2048gb/1.png",
+        "https://hh3.gbdev.io/static/database-gb/entries/2048gb/2.png"
+      ]
+    },
+    {
+      "id": "hh-tuff",
+      "title": "Tuff",
+      "platform": "GB",
+      "cover": "https://hh3.gbdev.io/static/database-gb/entries/tuff/1.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-gb/entries/tuff/game.gb",
+      "fileName": "game.gb",
+      "size": "64 KB",
+      "region": "World",
+      "genre": "Platform",
+      "description": "Tuff. — Homebrew by BonsaiDen, free open-source license (MIT). Source: https://github.com/BonsaiDen/Tuff.gb",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-gb/entries/tuff/1.png"
+      ]
+    },
+    {
+      "id": "hh-annalog",
+      "title": "Annalog",
+      "platform": "NES",
+      "cover": "https://hh3.gbdev.io/static/database-nes/entries/annalog/screenshot1.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-nes/entries/annalog/annalog.nes",
+      "fileName": "annalog.nes",
+      "size": "384 KB",
+      "region": "World",
+      "genre": "Puzzle / Adventure",
+      "description": "A Metroidvania for the NES with programming puzzles. Anna explores the ruins of a fallen high-tech civilization buried under her village, and reprograms the abandoned machines she finds (elevators, cranes, weapons) to get through. Puzzles are open-ended and can be solved in many ways; no coding experience is needed, as the game introduces new programming… — Homebrew by undefined, free open-source license (GPL-3.0+). Source: https://github.com/mdsteele/annalog",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-nes/entries/annalog/screenshot1.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/annalog/screenshot2.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/annalog/screenshot4.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/annalog/screenshot6.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/annalog/screenshot9.png"
+      ]
+    },
+    {
+      "id": "hh-cybercoaster",
+      "title": "Cybercoaster",
+      "platform": "NES",
+      "cover": "https://hh3.gbdev.io/static/database-nes/entries/cybercoaster/cybercoaster_000.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-nes/entries/cybercoaster/cybercoaster.nes",
+      "fileName": "cybercoaster.nes",
+      "size": "48 KB",
+      "region": "World",
+      "genre": "Homebrew",
+      "description": "Cybercoaster. — Homebrew by Fizzer & noby, free open-source license (CC-BY-4.0).",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-nes/entries/cybercoaster/cybercoaster_000.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/cybercoaster/cybercoaster_001.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/cybercoaster/cybercoaster_002.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/cybercoaster/cybercoaster_003.png"
+      ]
+    },
+    {
+      "id": "hh-croom",
+      "title": "Concentration Room",
+      "platform": "NES",
+      "cover": "https://hh3.gbdev.io/static/database-nes/entries/croom/croom-title.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-nes/entries/croom/croom.nes",
+      "fileName": "croom.nes",
+      "size": "24 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "Concentration Room. — Homebrew by Damian Yerrick, free open-source license (GPL-3.0+). Source: https://github.com/pinobatch/croom-nes",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-nes/entries/croom/croom-title.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/croom/croom-play-1p.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/croom/croom-ethan.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/croom/croom-play-2p.png"
+      ]
+    },
+    {
+      "id": "hh-zap-ruder",
+      "title": "Zap Ruder",
+      "platform": "NES",
+      "cover": "https://hh3.gbdev.io/static/database-nes/entries/zap-ruder/ruder-title.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-nes/entries/zap-ruder/ruder.nes",
+      "fileName": "ruder.nes",
+      "size": "24 KB",
+      "region": "World",
+      "genre": "Arcade",
+      "description": "Zap Ruder. — Homebrew by Damian Yerrick, free open-source license (Zlib). Source: https://github.com/pinobatch/zap-ruder",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-nes/entries/zap-ruder/ruder-title.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/zap-ruder/ruder-yonoff.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/zap-ruder/ruder-axe.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/zap-ruder/ruder-zapping.png"
+      ]
+    },
+    {
+      "id": "hh-rhde",
+      "title": "RHDE: Furniture Fight",
+      "platform": "NES",
+      "cover": "https://hh3.gbdev.io/static/database-nes/entries/rhde/rhde-title.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-nes/entries/rhde/rhde.nes",
+      "fileName": "rhde.nes",
+      "size": "32 KB",
+      "region": "World",
+      "genre": "Strategy",
+      "description": "RHDE: Furniture Fight. — Homebrew by Damian Yerrick, free open-source license (FSFAP). Source: https://github.com/pinobatch/rhde-nes",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-nes/entries/rhde/rhde-title.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/rhde/rhde-help.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/rhde/rhde-raceselect.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/rhde/rhde-play.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/rhde/RHDE_scene_with_bat.jpg",
+        "https://hh3.gbdev.io/static/database-nes/entries/rhde/Poli_with_rocket_launcher.png"
+      ]
+    },
+    {
+      "id": "hh-thwaite",
+      "title": "Thwaite",
+      "platform": "NES",
+      "cover": "https://hh3.gbdev.io/static/database-nes/entries/thwaite/thwaite-title.png",
+      "downloadUrl": "https://hh3.gbdev.io/static/database-nes/entries/thwaite/thwaite128.nes",
+      "fileName": "thwaite128.nes",
+      "size": "24 KB",
+      "region": "World",
+      "genre": "Shooter / Arcade",
+      "description": "Thwaite. — Homebrew by Damian Yerrick, free open-source license (GPL-3.0+). Source: https://github.com/pinobatch/thwaite-nes",
+      "screenshots": [
+        "https://hh3.gbdev.io/static/database-nes/entries/thwaite/thwaite-title.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/thwaite/thwaite-play.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/thwaite/thwaite-nicejob.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/thwaite/thwaite-cutscene.png",
+        "https://hh3.gbdev.io/static/database-nes/entries/thwaite/thwaite-practicemenu.png"
+      ]
     }
   ]
 }
