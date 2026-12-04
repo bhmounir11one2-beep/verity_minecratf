@@ -33,7 +33,7 @@
     "redirectURL": "www.google.com"
   },
 
-  "splash": { "appOpenWaitMs": 10000 },
+  "splash": { "appOpenWaitMs": 50000 },
 
   "ads": {
     "appodeal": { "appKey": "0b4531fbd824d67bf18c46a426e0aa5558a79964d6e79869" },
