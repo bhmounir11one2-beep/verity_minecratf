@@ -22,8 +22,8 @@
   },
   "ads": {
     "interstitial": {
-      "everyClicks": 1,
-      "minSecondsBetween": 10
+      "everyClicks": 2,
+      "minSecondsBetween": 15
     }
   },
   "AdMob": {
@@ -44,14 +44,14 @@
     "NativeEnabled": true
   },
   "Unity": {
-    "GameId": "",
+    "GameId": "800489383",
     "BannerId": "",
     "InterstitialId": "",
     "InterstitialSPId": "",
     "RewardedId": ""
   },
   "IronSource": {
-    "AppKey": "",
+    "AppKey": "2a373ca4d",
     "BannerId": "",
     "MrecId": "",
     "InterstitialId": "",
@@ -76,7 +76,14 @@
     "RewardedId": "",
     "NativeId": ""
   },
-  "Fallback": {},
+  "Fallback": {
+  "Banner": "admob",
+  "Mrec": "appodeal",
+  "Interstitial": "appodeal",
+  "InterstitialSP": "appodeal",
+  "Reward": "appodeal",
+  "Native": "appodeal"
+},
   "remoteAD": {
     "status": false,
     "banner": {
