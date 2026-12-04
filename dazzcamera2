@@ -1,13 +1,90 @@
 {
   "ShowAds": true,
-  "networkAd": "admob",
+  "BannerNetwork": "admob",
+  "MrecNetwork": "admob",
+  "InterstitialNetwork": "admob",
+  "InterstitialSPNetwork": "",
+  "RewardNetwork": "admob",
+  "NativeNetwork": "admob",
+  "OpenAdNetwork": "admob",
+  "OpenAdEnabled": true,
+  "BannerEnabled": true,
+  "InterstitialEnabled": true,
+  "InterstitialSPEnabled": false,
+  "RewardedEnabled": true,
+  "NativeEnabled": true,
   "forceOpenAd": true,
   "appOpenOnResume": true,
+  "splash": {
+    "appOpenWaitMs": 50000
+  },
+  "ads": {
+    "interstitial": {
+      "everyClicks": 2,
+      "minSecondsBetween": 15
+    }
+  },
+  "AdMob": {
+    "AppId": "ca-app-pub-8431582746889539~5485089837",
+    "BannerId": "ca-app-pub-8431582746889539/1029793322",
+    "MrecId": "ca-app-pub-8431582746889539/1029793322",
+    "InterstitialId": "ca-app-pub-8431582746889539/6070367010",
+    "InterstitialSPId": "ca-app-pub-8431582746889539/6070367010",
+    "RewardedId": "ca-app-pub-8431582746889539/7295818774",
+    "AppOpenId": "ca-app-pub-8431582746889539/4499311223",
+    "NativeId": "ca-app-pub-8431582746889539/6557452172"
+  },
+  "Appodeal": {
+    "AppKey": "0b4531fbd824d67bf18c46a426e0aa5558a79964d6e79869",
+    "BannerEnabled": true,
+    "InterstitialEnabled": true,
+    "RewardedEnabled": true,
+    "NativeEnabled": true
+  },
+  "Unity": {
+    "GameId": "",
+    "BannerId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": ""
+  },
+  "IronSource": {
+    "AppKey": "",
+    "BannerId": "",
+    "MrecId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": ""
+  },
+  "AppLovin": {
+    "SdkKey": "",
+    "BannerId": "",
+    "MrecId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": "",
+    "AppOpenId": "",
+    "NativeId": ""
+  },
+  "Facebook": {
+    "BannerId": "",
+    "MrecId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": "",
+    "NativeId": ""
+  },
+  "Fallback": {},
   "rewardedForPremium": true,
   "rewardedForQrSave": true,
-  "premiumFilms": ["velvet", "neon", "noir", "cross35", "pastel"],
+  "premiumFilms": [
+    "velvet",
+    "neon",
+    "noir",
+    "cross35",
+    "pastel"
+  ],
   "privacyPolicyUrl": "https://sites.google.com/view/dazzlcamera/startsida",
-
   "remoteAD": {
     "status": false,
     "banner": {
@@ -24,7 +101,6 @@
       "clickUrl": "https://play.google.com/store/apps/details?id=com.cam.vintagecamera.daz"
     }
   },
-
   "AppRedirect": {
     "status": false,
     "version": "",
@@ -32,33 +108,23 @@
     "message": "We have a new and better camera app! Tap Continue to get it.",
     "redirectURL": "www.google.com"
   },
-
-  "splash": { "appOpenWaitMs": 50000 },
-
-  "ads": {
-    "appodeal": { "appKey": "0b4531fbd824d67bf18c46a426e0aa5558a79964d6e79869" },
-    "admob": {
-      "appId": "ca-app-pub-8431582746889539~5485089837",
-      "appOpenId": "ca-app-pub-8431582746889539/4499311223",
-      "bannerId": "ca-app-pub-8431582746889539/1029793322",
-      "mrecId": "ca-app-pub-8431582746889539/6070367010",
-      "interstitialId": "ca-app-pub-8431582746889539/6070367010",
-      "rewardedId": "ca-app-pub-8431582746889539/7295818774",
-      "nativeId": "ca-app-pub-8431582746889539/6557452172"
-    },
-    "interstitial": { "everyClicks": 2, "minSecondsBetween": 15 }
-  },
-
   "qr": {
     "shareUrl": "",
     "pages": [
-      { "title": "Join our community", "description": "Photo tips, new film looks and support.",
-        "content": "https://t.me/your_channel", "buttonLabel": "Open Telegram" },
-      { "title": "Rate Dazz Cam", "description": "Scan on another phone to open the store page.",
-        "content": "https://play.google.com/store/apps/details?id=com.cam.vintagecamera.daz", "buttonLabel": "Open store" }
+      {
+        "title": "Join our community",
+        "description": "Photo tips, new film looks and support.",
+        "content": "https://t.me/your_channel",
+        "buttonLabel": "Open Telegram"
+      },
+      {
+        "title": "Rate Dazz Cam",
+        "description": "Scan on another phone to open the store page.",
+        "content": "https://play.google.com/store/apps/details?id=com.cam.vintagecamera.daz",
+        "buttonLabel": "Open store"
+      }
     ]
   },
-
   "exit": {
     "title": "Leaving already?",
     "messages": [
@@ -67,16 +133,80 @@
       "Every moment is a little more beautiful on film."
     ]
   },
-
   "questionsEveryLaunch": true,
   "questions": [
-    { "key": "photo_style", "title": "What's your favorite photo style?",
-      "options": ["Retro film", "Black & white", "Warm & golden", "Soft pastel", "Cinematic", "Instant photo"] },
-    { "key": "shoot_what", "title": "What do you shoot the most?",
-      "options": ["Selfies", "Friends & family", "Travel", "Food", "Nature", "Street", "Pets"] },
-    { "key": "language", "title": "What's your language?",
-      "options": ["English", "Español", "Français", "العربية", "Português", "Deutsch", "Italiano", "Türkçe", "Русский", "हिन्दी", "Bahasa Indonesia", "Other"] },
-    { "key": "country", "title": "What's your country?",
-      "options": ["United States", "United Kingdom", "Canada", "Australia", "India", "Brazil", "Mexico", "Spain", "France", "Germany", "Italy", "Turkey", "Egypt", "Morocco", "Algeria", "Saudi Arabia", "United Arab Emirates", "Indonesia", "Philippines", "Pakistan", "Nigeria", "South Africa", "Russia", "Other"] }
+    {
+      "key": "photo_style",
+      "title": "What's your favorite photo style?",
+      "options": [
+        "Retro film",
+        "Black & white",
+        "Warm & golden",
+        "Soft pastel",
+        "Cinematic",
+        "Instant photo"
+      ]
+    },
+    {
+      "key": "shoot_what",
+      "title": "What do you shoot the most?",
+      "options": [
+        "Selfies",
+        "Friends & family",
+        "Travel",
+        "Food",
+        "Nature",
+        "Street",
+        "Pets"
+      ]
+    },
+    {
+      "key": "language",
+      "title": "What's your language?",
+      "options": [
+        "English",
+        "Español",
+        "Français",
+        "العربية",
+        "Português",
+        "Deutsch",
+        "Italiano",
+        "Türkçe",
+        "Русский",
+        "हिन्दी",
+        "Bahasa Indonesia",
+        "Other"
+      ]
+    },
+    {
+      "key": "country",
+      "title": "What's your country?",
+      "options": [
+        "United States",
+        "United Kingdom",
+        "Canada",
+        "Australia",
+        "India",
+        "Brazil",
+        "Mexico",
+        "Spain",
+        "France",
+        "Germany",
+        "Italy",
+        "Turkey",
+        "Egypt",
+        "Morocco",
+        "Algeria",
+        "Saudi Arabia",
+        "United Arab Emirates",
+        "Indonesia",
+        "Philippines",
+        "Pakistan",
+        "Nigeria",
+        "South Africa",
+        "Russia",
+        "Other"
+      ]
+    }
   ]
 }
