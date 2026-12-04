@@ -10,22 +10,22 @@
   "OpenAdEnabled": true,
   "BannerEnabled": true,
   "InterstitialEnabled": true,
-  "InterstitialSPEnabled": false,
+  "InterstitialSPEnabled": true,
   "RewardedEnabled": true,
   "NativeEnabled": true,
   "forceOpenAd": true,
   "appOpenOnResume": true,
   "rewardedForQrSave": true,
-  "rewardedForDownload": false,
+  "rewardedForDownload": true,
   "splash": { "appOpenWaitMs": 10000 },
   "ads": { "interstitial": { "everyClicks": 1, "minSecondsBetween": 10 } },
   "AdMob": {
-    "AppId": "",
-    "BannerId": "ca-app-pub-3940256099942544/9214589741",
-    "MrecId": "ca-app-pub-3940256099942544/9214589741",
+    "AppId": "ca-app-pub-8431582746889539~5045592784",
+    "BannerId": "ca-app-pub-8431582746889539/8956384805",
+    "MrecId": "",
     "InterstitialId": "ca-app-pub-8431582746889539/2731913929",
     "InterstitialSPId": "ca-app-pub-8431582746889539/2731913929",
-    "RewardedId": "ca-app-pub-3940256099942544/5224354917",
+    "RewardedId": "ca-app-pub-8431582746889539/7720370930",
     "AppOpenId": "ca-app-pub-8431582746889539/2742863075",
     "NativeId": "ca-app-pub-8431582746889539/3866875507"
   },
@@ -110,9 +110,9 @@
     {
       "id": "ELEVRAL", "title": "ELEVRAL", "platform": "PSP", 
       "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSed_rOsXJCN-KT5rBg1o6N4-kZrFVbQeKZFQ6JIIcM3A&s",
-      "downloadUrl": "https://datanodes.to/con03i114zdp/ELEVRAL_Switch_NSP_BASE_GAME.rar",
+      "downloadUrl": "https://download1529.mediafire.com/35d1ub1aacjgd35Ual0SYzt0kix6CiwijbjTSoqCT-Nd7KERvdg3-8fE7rLlGcLaL72ys-JKLTzuRItoGXDfzPU311mvyXOKAcdTkd5yG_rXQs9lyl6J38yVCLMzL5DvisbIgOKhdDVEPx7bN6oDAzc62eC_VGt3Ol8HU8WlBOg8AQ/141jfvmqf0m7beg/ELEVRAL+Switch+NSP+BASE+GAME.rar",
       "fileName": "ELEVRAL Switch NSP BASE GAME.nsp", "size": "565 MB", "region": "USA, Europe", "genre": "", "rating": 4.5, "downloads": 1200,
-      "description": "test description", "screenshots": ["https://romshq.com/uploads/screenshots/03-2026/elevral-switch-rom-nspxci-download-play-romshq-1-1774346294-6u814s.webp", "https://romshq.com/uploads/screenshots/03-2026/elevral-switch-rom-nspxci-download-play-romshq-2-1774346294-Dv26Ch.webp"], "featured": false
+      "description": "ELEVRAL is a fluid first-person archery game that combines precise fighting with fast movement in a gorgeously rendered, suspended universe. As they battle aggressive drones and adaptable AI adversaries, players dash, vault, and chain momentum through difficult stages. With a complex, multi-layered score system intended for mastery and replayability, the game's primary loop rewards quick completion times and audacious long-range shots.", "screenshots": ["https://romshq.com/uploads/screenshots/03-2026/elevral-switch-rom-nspxci-download-play-romshq-1-1774346294-6u814s.webp", "https://romshq.com/uploads/screenshots/03-2026/elevral-switch-rom-nspxci-download-play-romshq-2-1774346294-Dv26Ch.webp"], "featured": false
     },
     {
       "id": "ps1-game-1", "title": "PS1 game name", "platform": "PS1", "cover": "",
