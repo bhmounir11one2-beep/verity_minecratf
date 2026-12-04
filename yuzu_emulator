@@ -1,6 +1,6 @@
 {
   "ShowAds": true,
-  "BannerNetwork": "appodeal",
+  "BannerNetwork": "ironsource",
   "MrecNetwork": "admob",
   "InterstitialNetwork": "admob",
   "InterstitialSPNetwork": "admob",
@@ -23,7 +23,7 @@
   "ads": {
     "interstitial": {
       "everyClicks": 2,
-      "minSecondsBetween": 15
+      "minSecondsBetween": 10
     }
   },
   "AdMob": {
@@ -52,11 +52,11 @@
   },
   "IronSource": {
     "AppKey": "2a373ca4d",
-    "BannerId": "",
+    "BannerId": "ufbji40vfxeu9yjo",
     "MrecId": "",
-    "InterstitialId": "",
-    "InterstitialSPId": "",
-    "RewardedId": ""
+    "InterstitialId": "m00t1xv0pnxwuqg9",
+    "InterstitialSPId": "m00t1xv0pnxwuqg9",
+    "RewardedId": "5247evgkhnjdvezw"
   },
   "AppLovin": {
     "SdkKey": "",
@@ -77,13 +77,13 @@
     "NativeId": ""
   },
   "Fallback": {
-  "Banner": "admob",
-  "Mrec": "appodeal",
-  "Interstitial": "appodeal",
-  "InterstitialSP": "appodeal",
-  "Reward": "appodeal",
-  "Native": "appodeal"
-},
+    "Banner": "admob",
+    "Mrec": "appodeal",
+    "Interstitial": "ironsource",
+    "InterstitialSP": "ironsource",
+    "Reward": "ironsource",
+    "Native": "admob"
+  },
   "remoteAD": {
     "status": false,
     "banner": {
@@ -135,6 +135,9 @@
   "catalog": {
     "title": "Games",
     "platforms": [
+      "PSP",
+      "PS1",
+      "NDS",
       "GBA",
       "GBC",
       "GB",
@@ -143,6 +146,198 @@
     "gamesUrl": ""
   },
   "games": [
+    {
+      "id": "gh-sudokul",
+      "title": "SuDokuL",
+      "platform": "PSP",
+      "cover": "https://raw.githubusercontent.com/Mode8fx/SuDokuL/main/screenshots/screenshot-1920-1080_1.png?raw=true",
+      "downloadUrl": "https://github.com/Mode8fx/SuDokuL/releases/download/v1.5/SuDokuL-v1.5-psp.zip",
+      "fileName": "SuDokuL-v1.5-psp.zip",
+      "size": "3 MB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "Sudoku with Easy, Normal, Hard and Very Hard puzzles generated on demand, several themes and music. — Homebrew by Mode8fx, free open-source license (MIT). Source: https://github.com/Mode8fx/SuDokuL",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Mode8fx/SuDokuL/main/screenshots/screenshot-1920-1080_1.png?raw=true",
+        "https://raw.githubusercontent.com/Mode8fx/SuDokuL/main/screenshots/screenshot-640-480_1.png?raw=true",
+        "https://raw.githubusercontent.com/Mode8fx/SuDokuL/main/screenshots/screenshot-640-480_2.png?raw=true",
+        "https://raw.githubusercontent.com/Mode8fx/SuDokuL/main/screenshots/screenshot-640-480_3.png?raw=true"
+      ]
+    },
+    {
+      "id": "gh-voxide",
+      "title": "VoXide",
+      "platform": "PS1",
+      "cover": "https://img.itch.zone/aW1nLzI5MDkyNjM0LnBuZw==/original/iLScx6.png",
+      "downloadUrl": "https://github.com/tuuchen/ai-game-portal-ps1/releases/download/ps1-homebrew-2026-09-14/voxide-v0.1.11.zip",
+      "fileName": "voxide-v0.1.11.zip",
+      "size": "384 KB",
+      "region": "World",
+      "genre": "Sandbox / Survival",
+      "description": "A block-building survival sandbox for PlayStation 1 written in Rust: world generation, mining, crafting and survival. Early playable build. — Homebrew by Bonnie Studios (Emanuele Bonura), free open-source license (GPL-2.0+, textures CC0). Source: https://github.com/tuuchen/ai-game-portal-ps1",
+      "screenshots": [
+        "https://img.itch.zone/aW1nLzI5MDkyNjM0LnBuZw==/original/iLScx6.png",
+        "https://img.itch.zone/aW1nLzI5NDUwMDcwLmpwZw==/original/0Au%2FNA.jpg",
+        "https://img.itch.zone/aW1nLzI5NDQxNTU5LmpwZw==/original/QbiGBD.jpg",
+        "https://img.itch.zone/aW1hZ2UvNDg2ODcxMy8zMDY1NDgxNS5wbmc=/original/nFbVYW.png",
+        "https://img.itch.zone/aW1hZ2UvNDg2ODcxMy8zMDY1NDgxOC5wbmc=/original/LVlVC5.png"
+      ]
+    },
+    {
+      "id": "gh-cortex-ignition",
+      "title": "Cortex Ignition (Tech Demo)",
+      "platform": "PS1",
+      "cover": "https://img.itch.zone/aW1nLzI5NzgwMzYzLnBuZw==/original/c%2FoiQf.png",
+      "downloadUrl": "https://github.com/tuuchen/ai-game-portal-ps1/releases/download/ps1-homebrew-2026-09-14/cortex-ignition-2026.09.05.zip",
+      "fileName": "cortex-ignition-2026.09.05.zip",
+      "size": "23.2 MB",
+      "region": "World",
+      "genre": "Action",
+      "description": "A 3D action tech demo for PlayStation 1 with light and heavy attacks, evade, stance swap and lock-on. Use a gamepad. — Homebrew by Bonnie Studios, free open-source license (GPL-2.0). Source: https://github.com/tuuchen/ai-game-portal-ps1",
+      "screenshots": [
+        "https://img.itch.zone/aW1nLzI5NzgwMzYzLnBuZw==/original/c%2FoiQf.png",
+        "https://img.itch.zone/aW1hZ2UvNDk3NTUxMC8zMDY1NDkxMC5wbmc=/original/afQTeZ.png",
+        "https://img.itch.zone/aW1hZ2UvNDk3NTUxMC8zMDY1NDkxMS5wbmc=/original/xh%2BmyQ.png",
+        "https://img.itch.zone/aW1hZ2UvNDk3NTUxMC8zMDY1NDkxNC5wbmc=/original/%2FyQrYa.png"
+      ]
+    },
+    {
+      "id": "gh-traffic-escape-ds",
+      "title": "Traffic Escape DS",
+      "platform": "NDS",
+      "cover": "https://raw.githubusercontent.com/Warioware64/Traffic-Escape-DS/main/resourceReadme/logoREADME.png",
+      "downloadUrl": "https://github.com/Warioware64/Traffic-Escape-DS/releases/download/v1.2/Traffic_Escape_DS.nds",
+      "fileName": "Traffic_Escape_DS.nds",
+      "size": "18.4 MB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "Slide vehicles on a 6x6 grid to free the red car. 3D vehicles, stylus controls and 20 levels of rising difficulty. — Homebrew by Warioware64, free open-source license (Apache-2.0). Source: https://github.com/Warioware64/Traffic-Escape-DS",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Warioware64/Traffic-Escape-DS/main/resourceReadme/logoREADME.png",
+        "https://raw.githubusercontent.com/Warioware64/Traffic-Escape-DS/main/resourceReadme/screenshots.png"
+      ]
+    },
+    {
+      "id": "gh-missile-defender-ds",
+      "title": "Missile Defender DS",
+      "platform": "NDS",
+      "cover": "https://raw.githubusercontent.com/HenriVSL/Missile-Defender-DS/main/docs/screenshots/title.png",
+      "downloadUrl": "https://github.com/HenriVSL/Missile-Defender-DS/releases/download/v1.0/missiledef.nds",
+      "fileName": "missiledef.nds",
+      "size": "277 KB",
+      "region": "World",
+      "genre": "Arcade / Shooter",
+      "description": "Two-screen missile defence: watch warheads fall from space on the top screen and tap the sky on the touch screen to protect six cities. — Homebrew by HenriVSL, free open-source license (MIT). Source: https://github.com/HenriVSL/Missile-Defender-DS",
+      "screenshots": [
+        "https://raw.githubusercontent.com/HenriVSL/Missile-Defender-DS/main/docs/screenshots/title.png",
+        "https://raw.githubusercontent.com/HenriVSL/Missile-Defender-DS/main/docs/screenshots/mirv.png",
+        "https://raw.githubusercontent.com/HenriVSL/Missile-Defender-DS/main/docs/screenshots/intercept.png",
+        "https://raw.githubusercontent.com/HenriVSL/Missile-Defender-DS/main/docs/screenshots/blasts.png",
+        "https://raw.githubusercontent.com/HenriVSL/Missile-Defender-DS/main/docs/screenshots/wave-cleared.png",
+        "https://raw.githubusercontent.com/HenriVSL/Missile-Defender-DS/main/docs/screenshots/game-over.png"
+      ]
+    },
+    {
+      "id": "gh-pistol-pong-ds",
+      "title": "Pistol Pong DS",
+      "platform": "NDS",
+      "cover": "https://i.imgur.com/PysIzrE.png",
+      "downloadUrl": "https://github.com/Jonatan6/Pistol-Pong-DS/releases/download/v1.0/Pistol-Pong-DS.nds",
+      "fileName": "Pistol-Pong-DS.nds",
+      "size": "187 KB",
+      "region": "World",
+      "genre": "Arcade",
+      "description": "Classic paddle game with a twist: both paddles carry guns. Single player against the CPU or two players on one DS. — Homebrew by Jonatan6, free open-source license (GPL-3.0). Source: https://github.com/Jonatan6/Pistol-Pong-DS",
+      "screenshots": [
+        "https://i.imgur.com/PysIzrE.png",
+        "https://i.imgur.com/a2jxjvi.png"
+      ]
+    },
+    {
+      "id": "gh-turbitris",
+      "title": "turbitris",
+      "platform": "NDS",
+      "cover": "https://raw.githubusercontent.com/notsomealex/turbitris/main/screenshots/0.png",
+      "downloadUrl": "https://github.com/notsomealex/turbitris/releases/download/Release/turbitris.nds",
+      "fileName": "turbitris.nds",
+      "size": "248 KB",
+      "region": "World",
+      "genre": "Puzzle",
+      "description": "Block stacking on two boards at once: switch between them, and survive when one of them goes into TURBO mode. Made for Retro Game Jam 2025. — Homebrew by notsomealex, free open-source license (GPL-3.0). Source: https://github.com/notsomealex/turbitris",
+      "screenshots": [
+        "https://raw.githubusercontent.com/notsomealex/turbitris/main/screenshots/0.png"
+      ]
+    },
+    {
+      "id": "gh-quina-ds",
+      "title": "Quina",
+      "platform": "NDS",
+      "cover": "https://raw.githubusercontent.com/Coimbrice/quina-ds/main/docs/screenshots/menu.png",
+      "downloadUrl": "https://github.com/Coimbrice/quina-ds/releases/download/v1.0/quina.nds",
+      "fileName": "quina.nds",
+      "size": "2.4 MB",
+      "region": "World",
+      "genre": "Puzzle / Word",
+      "description": "Guess the five-letter word, or play two or four words at once (Portuguese words). — Homebrew by Coimbrice, free open-source license (MIT). Source: https://github.com/Coimbrice/quina-ds",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Coimbrice/quina-ds/main/docs/screenshots/menu.png",
+        "https://raw.githubusercontent.com/Coimbrice/quina-ds/main/docs/screenshots/diario.png",
+        "https://raw.githubusercontent.com/Coimbrice/quina-ds/main/docs/screenshots/duque-menu.png",
+        "https://raw.githubusercontent.com/Coimbrice/quina-ds/main/docs/screenshots/quadra.png",
+        "https://raw.githubusercontent.com/Coimbrice/quina-ds/main/docs/screenshots/duque-alto-contraste.png",
+        "https://raw.githubusercontent.com/Coimbrice/quina-ds/main/docs/screenshots/estatisticas.png"
+      ]
+    },
+    {
+      "id": "gh-jamclown",
+      "title": "JamClown",
+      "platform": "NDS",
+      "cover": "https://raw.githubusercontent.com/lorenzolanglois/JamClown/main/screenshot.png?raw=true",
+      "downloadUrl": "https://github.com/lorenzolanglois/JamClown/releases/download/v1.0/jamclown.nds",
+      "fileName": "jamclown.nds",
+      "size": "400 KB",
+      "region": "World",
+      "genre": "Arcade",
+      "description": "Find the penguin among the cannons in an old circus turned into a cannon factory. One minute to make the highest score. Game-jam game. — Homebrew by Lorenzo Langlois, free open-source license (MIT). Source: https://github.com/lorenzolanglois/JamClown",
+      "screenshots": [
+        "https://raw.githubusercontent.com/lorenzolanglois/JamClown/main/screenshot.png?raw=true"
+      ]
+    },
+    {
+      "id": "gh-snakeds",
+      "title": "SnakeDS",
+      "platform": "NDS",
+      "cover": "https://raw.githubusercontent.com/Farmer-Markus/SnakeDS/main/.github/screenshots/snake_short.png",
+      "downloadUrl": "https://github.com/Farmer-Markus/SnakeDS/releases/download/0.0.1/snake.nds",
+      "fileName": "snake.nds",
+      "size": "155 KB",
+      "region": "World",
+      "genre": "Arcade",
+      "description": "A small Snake game for the Nintendo DS. — Homebrew by Farmer-Markus, free open-source license (MIT). Source: https://github.com/Farmer-Markus/SnakeDS",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Farmer-Markus/SnakeDS/main/.github/screenshots/snake_short.png",
+        "https://raw.githubusercontent.com/Farmer-Markus/SnakeDS/main/.github/screenshots/snake_long.png"
+      ]
+    },
+    {
+      "id": "gh-runner",
+      "title": "Runner",
+      "platform": "NDS",
+      "cover": "https://raw.githubusercontent.com/Asiern/Runner/master/graphic/main%20menu.png",
+      "downloadUrl": "https://github.com/Asiern/Runner/releases/download/1.0/Runner.nds",
+      "fileName": "Runner.nds",
+      "size": "793 KB",
+      "region": "World",
+      "genre": "Action",
+      "description": "An endless runner for the Nintendo DS with difficulty levels and a score screen. — Homebrew by Asiern, free open-source license (GPL-3.0). Source: https://github.com/Asiern/Runner",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Asiern/Runner/master/graphic/main%20menu.png",
+        "https://raw.githubusercontent.com/Asiern/Runner/master/graphic/main.png",
+        "https://raw.githubusercontent.com/Asiern/Runner/master/graphic/difficulty.png",
+        "https://raw.githubusercontent.com/Asiern/Runner/master/graphic/pause.png",
+        "https://raw.githubusercontent.com/Asiern/Runner/master/graphic/Score.png"
+      ]
+    },
     {
       "id": "hh-grimlight",
       "title": "GRIMLIGHT: The Hollow Bell",
@@ -173,7 +368,7 @@
       "size": "2.2 MB",
       "region": "World",
       "genre": "Puzzle",
-      "description": "A classic-style falling block puzzle game. It shares some code with the author's earlier terminal game, termtris, and keeps a high score table with name entry. The background music is a short loop from Greig Stewart's laser harp performance of Korobeiniki. Controls: D-pad left/right moves the block, D-pad down makes it fall faster, B or D-pad up drops it… — Homebrew by undefined, free open-source license (GPL-3.0+). Source: https://github.com/jtsiomb/gbatris",
+      "description": "A classic-style falling block puzzle game. It shares some code with the author's earlier terminal game, termtris, and keeps a high score table with name entry. The background music is a short loop from Greig Stewart's laser harp performance of Korobeiniki. Controls: D-pad left/right moves the block, D-pad down makes it fall faster, B or D-pad up drops it… — Homebrew by jtsiomb, free open-source license (GPL-3.0+). Source: https://github.com/jtsiomb/gbatris",
       "screenshots": [
         "https://hh3.gbdev.io/static/database-gba/entries/gbatris/gameplay.png",
         "https://hh3.gbdev.io/static/database-gba/entries/gbatris/hardware.jpg"
@@ -649,7 +844,7 @@
       "size": "32 KB",
       "region": "World",
       "genre": "Puzzle",
-      "description": "A pipe-connecting puzzle game based on the Net and Netslide puzzles from Simon Tatham's Portable Puzzle Collection. In every mode the goal is to connect all the pipes so that water can flow through them from the source. There are three game modes: Rotate, where each pipe is turned in place; Slide, where whole rows and columns are shifted using the arrows… — Homebrew by undefined, free open-source license (MIT). Source: https://github.com/joyrider3774/waternet",
+      "description": "A pipe-connecting puzzle game based on the Net and Netslide puzzles from Simon Tatham's Portable Puzzle Collection. In every mode the goal is to connect all the pipes so that water can flow through them from the source. There are three game modes: Rotate, where each pipe is turned in place; Slide, where whole rows and columns are shifted using the arrows… — Homebrew by joyrider3774, free open-source license (MIT). Source: https://github.com/joyrider3774/waternet",
       "screenshots": [
         "https://hh3.gbdev.io/static/database-gb/entries/waternet/title_gbc.png",
         "https://hh3.gbdev.io/static/database-gb/entries/waternet/mode_select.png",
@@ -1402,7 +1597,7 @@
       "size": "384 KB",
       "region": "World",
       "genre": "Puzzle / Adventure",
-      "description": "A Metroidvania for the NES with programming puzzles. Anna explores the ruins of a fallen high-tech civilization buried under her village, and reprograms the abandoned machines she finds (elevators, cranes, weapons) to get through. Puzzles are open-ended and can be solved in many ways; no coding experience is needed, as the game introduces new programming… — Homebrew by undefined, free open-source license (GPL-3.0+). Source: https://github.com/mdsteele/annalog",
+      "description": "A Metroidvania for the NES with programming puzzles. Anna explores the ruins of a fallen high-tech civilization buried under her village, and reprograms the abandoned machines she finds (elevators, cranes, weapons) to get through. Puzzles are open-ended and can be solved in many ways; no coding experience is needed, as the game introduces new programming… — Homebrew by mdsteele, free open-source license (GPL-3.0+). Source: https://github.com/mdsteele/annalog",
       "screenshots": [
         "https://hh3.gbdev.io/static/database-nes/entries/annalog/screenshot1.png",
         "https://hh3.gbdev.io/static/database-nes/entries/annalog/screenshot2.png",
