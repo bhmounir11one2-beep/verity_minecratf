@@ -1,12 +1,12 @@
 {
   "ShowAds": true,
-  "networkAd": "appodeal",
+  "networkAd": "admob",
   "forceOpenAd": true,
   "appOpenOnResume": true,
   "rewardedForPremium": true,
   "rewardedForQrSave": true,
   "premiumFilms": ["velvet", "neon", "noir", "cross35", "pastel"],
-  "privacyPolicyUrl": "",
+  "privacyPolicyUrl": "https://sites.google.com/view/dazzlcamera/startsida",
 
   "remoteAD": {
     "status": false,
@@ -33,18 +33,18 @@
     "redirectURL": "www.google.com"
   },
 
-  "splash": { "appOpenWaitMs": 10000 },
+  "splash": { "appOpenWaitMs": 5000 },
 
   "ads": {
-    "appodeal": { "appKey": "e5ba4e92d513dff4f84a16066bb8d2aa981e1d9d0cb93ecf" },
+    "appodeal": { "appKey": "0b4531fbd824d67bf18c46a426e0aa5558a79964d6e79869" },
     "admob": {
-      "appId": "ca-app-pub-8431582746889539~9221237011",
-      "appOpenId": "ca-app-pub-3940256099942544/9257395921",
-      "bannerId": "ca-app-pub-3940256099942544/9214589741",
-      "mrecId": "ca-app-pub-3940256099942544/1033173712",
-      "interstitialId": "ca-app-pub-3940256099942544/1033173712",
-      "rewardedId": "ca-app-pub-3940256099942544/5224354917",
-      "nativeId": "ca-app-pub-3940256099942544/2247696110"
+      "appId": "ca-app-pub-8431582746889539~5485089837",
+      "appOpenId": "ca-app-pub-8431582746889539/4499311223",
+      "bannerId": "ca-app-pub-8431582746889539/1029793322",
+      "mrecId": "ca-app-pub-8431582746889539/6070367010",
+      "interstitialId": "ca-app-pub-8431582746889539/6070367010",
+      "rewardedId": "ca-app-pub-8431582746889539/7295818774",
+      "nativeId": "ca-app-pub-8431582746889539/6557452172"
     },
     "interstitial": { "everyClicks": 2, "minSecondsBetween": 35 }
   },
