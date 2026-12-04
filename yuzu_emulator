@@ -18,7 +18,7 @@
   "rewardedForQrSave": true,
   "rewardedForDownload": false,
   "splash": { "appOpenWaitMs": 10000 },
-  "ads": { "interstitial": { "everyClicks": 2, "minSecondsBetween": 35 } },
+  "ads": { "interstitial": { "everyClicks": 1, "minSecondsBetween": 10 } },
   "AdMob": {
     "AppId": "",
     "BannerId": "ca-app-pub-3940256099942544/9214589741",
@@ -27,9 +27,9 @@
     "InterstitialSPId": "ca-app-pub-8431582746889539/2731913929",
     "RewardedId": "ca-app-pub-3940256099942544/5224354917",
     "AppOpenId": "ca-app-pub-8431582746889539/2742863075",
-    "NativeId": "ca-app-pub-3940256099942544/2247696110"
+    "NativeId": "ca-app-pub-8431582746889539/3866875507"
   },
-  "Appodeal": { "AppKey": "40ade5ef317d9e775710d20abf8c316c3f6b8f49c4451bc0", "BannerEnabled": true, "InterstitialEnabled": true, "RewardedEnabled": true, "NativeEnabled": true },
+  "Appodeal": { "AppKey": "5531d54300ddde1f170ee283ec484134dda4f4c5a6e9b020", "BannerEnabled": true, "InterstitialEnabled": true, "RewardedEnabled": true, "NativeEnabled": true },
   "Unity": { "GameId": "", "BannerId": "", "InterstitialId": "", "InterstitialSPId": "", "RewardedId": "" },
   "IronSource": { "AppKey": "", "BannerId": "", "MrecId": "", "InterstitialId": "", "InterstitialSPId": "", "RewardedId": "" },
   "AppLovin": { "SdkKey": "", "BannerId": "", "MrecId": "", "InterstitialId": "", "InterstitialSPId": "", "RewardedId": "", "AppOpenId": "", "NativeId": "" },
