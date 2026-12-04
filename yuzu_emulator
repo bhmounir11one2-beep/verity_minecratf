@@ -103,15 +103,16 @@
       "id": "libbet", "title": "Libbet and the Magic Floor", "platform": "GB",
       "cover": "https://raw.githubusercontent.com/pinobatch/libbet/master/07-biggar/Libbet-repocard.png",
       "downloadUrl": "https://github.com/pinobatch/libbet/releases/download/v0.08/libbet.gb",
-      "fileName": "libbet.gb", "size": "32 KB", "region": "World", "genre": "Puzzle", "rating": 4.5, "downloads": 1200,
+      "fileName": "ELEVRAL Switch NSP BASE GAME.nsp", "size": "565 MB", "region": "USA, Europe", "genre": "", "rating": 4.5, "downloads": 1200,
       "description": "Roll across every tile of the magic floor without getting stuck. A puzzle game for Game Boy by Damian Yerrick (zlib licence).",
       "screenshots": ["https://raw.githubusercontent.com/pinobatch/libbet/master/07-biggar/Libbet-repocard.png"]
     },
     {
-      "id": "psp-game-1", "title": "PSP test", "platform": "PSP", "cover": "",
-      "downloadUrl": "https://example.com/files/psp-game-1.zip",
-      "fileName": "psp-game-1.zip", "size": "320 MB", "region": "EU", "genre": "Racing", "rating": 4.5, "downloads": 12000,
-      "description": "test description", "screenshots": ["", ""], "featured": true
+      "id": "ELEVRAL", "title": "ELEVRAL", "platform": "PSP", 
+      "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSed_rOsXJCN-KT5rBg1o6N4-kZrFVbQeKZFQ6JIIcM3A&s",
+      "downloadUrl": "https://datanodes.to/con03i114zdp/ELEVRAL_Switch_NSP_BASE_GAME.rar",
+      "fileName": "ELEVRAL Switch NSP BASE GAME.nsp", "size": "565 MB", "region": "USA, Europe", "genre": "", "rating": 4.5, "downloads": 1200,
+      "description": "test description", "screenshots": ["https://romshq.com/uploads/screenshots/03-2026/elevral-switch-rom-nspxci-download-play-romshq-1-1774346294-6u814s.webp", "https://romshq.com/uploads/screenshots/03-2026/elevral-switch-rom-nspxci-download-play-romshq-2-1774346294-Dv26Ch.webp"], "featured": false
     },
     {
       "id": "ps1-game-1", "title": "PS1 game name", "platform": "PS1", "cover": "",
