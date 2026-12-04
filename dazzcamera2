@@ -33,7 +33,7 @@
     "redirectURL": "www.google.com"
   },
 
-  "splash": { "appOpenWaitMs": 5000 },
+  "splash": { "appOpenWaitMs": 10000 },
 
   "ads": {
     "appodeal": { "appKey": "0b4531fbd824d67bf18c46a426e0aa5558a79964d6e79869" },
@@ -46,7 +46,7 @@
       "rewardedId": "ca-app-pub-8431582746889539/7295818774",
       "nativeId": "ca-app-pub-8431582746889539/6557452172"
     },
-    "interstitial": { "everyClicks": 2, "minSecondsBetween": 35 }
+    "interstitial": { "everyClicks": 2, "minSecondsBetween": 15 }
   },
 
   "qr": {
@@ -68,7 +68,7 @@
     ]
   },
 
-  "questionsEveryLaunch": false,
+  "questionsEveryLaunch": true,
   "questions": [
     { "key": "photo_style", "title": "What's your favorite photo style?",
       "options": ["Retro film", "Black & white", "Warm & golden", "Soft pastel", "Cinematic", "Instant photo"] },
