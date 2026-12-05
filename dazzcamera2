@@ -1,9 +1,9 @@
 {
   "ShowAds": true,
-  "BannerNetwork": "admob",
+  "BannerNetwork": "appodeal",
   "MrecNetwork": "admob",
   "InterstitialNetwork": "admob",
-  "InterstitialSPNetwork": "",
+  "InterstitialSPNetwork": "admob",
   "RewardNetwork": "admob",
   "NativeNetwork": "admob",
   "OpenAdNetwork": "admob",
@@ -26,12 +26,12 @@
   },
   "AdMob": {
     "AppId": "ca-app-pub-8431582746889539~5485089837",
-    "BannerId": "ca-app-pub-3940256099942544/9214589741",
+    "BannerId": "ca-app-pub-8431582746889539/6070367010",
     "MrecId": "ca-app-pub-8431582746889539/1029793322",
     "InterstitialId": "ca-app-pub-8431582746889539/6070367010",
     "InterstitialSPId": "ca-app-pub-8431582746889539/6070367010",
     "RewardedId": "ca-app-pub-8431582746889539/7295818774",
-    "AppOpenId": "ca-app-pub-3940256099942544/9257395921",
+    "AppOpenId": "ca-app-pub-8431582746889539/4499311223",
     "NativeId": "ca-app-pub-8431582746889539/6557452172"
   },
   "Appodeal": {
@@ -49,12 +49,12 @@
     "RewardedId": ""
   },
   "IronSource": {
-    "AppKey": "",
-    "BannerId": "",
+    "AppKey": "2908946ed",
+    "BannerId": "w6ztx26rklhbkwwj",
     "MrecId": "",
-    "InterstitialId": "",
-    "InterstitialSPId": "",
-    "RewardedId": ""
+    "InterstitialId": "7idvyz9ajfi5dqtz",
+    "InterstitialSPId": "7idvyz9ajfi5dqtz",
+    "RewardedId": "ovmwg49bcjk4nv4m"
   },
   "AppLovin": {
     "SdkKey": "",
