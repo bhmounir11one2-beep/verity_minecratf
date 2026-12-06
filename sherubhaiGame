@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 2,
+  "niche": "life simulator",
+  "ShowAds": true,
+  "networkAd": "admob",
+  "splash": {
+    "title": "SHERU BHAI",
+    "imageUrl": "",
+    "appOpenWaitMs": 8000
+  },
+  "background": {
+    "type": "image",
+    "videoUrl": "",
+    "imageUrl": "",
+    "loop": true,
+    "muted": true
+  },
+  "theme": {
+    "backgroundColor": "#14100A",
+    "frameColor": "#D4A72C",
+    "bannerColor": "#D4A72C",
+    "exitColor": "#C62828",
+    "titleColor": "#FFF6E0"
+  },
+  "ads": {
+    "appodeal": {
+      "appKey": ""
+    },
+    "admob": {
+      "appId": "ca-app-pub-3940256099942544~3347511713",
+      "appOpenId": "ca-app-pub-3940256099942544/9257395921",
+      "bannerLeftId": "ca-app-pub-3940256099942544/9214589741",
+      "bannerRightId": "ca-app-pub-3940256099942544/9214589741",
+      "interstitialId": "ca-app-pub-3940256099942544/1033173712",
+      "rewardedId": "ca-app-pub-3940256099942544/5224354917"
+    },
+    "interstitial": {
+      "everyClicks": 2
+    }
+  },
+  "pages": [
+    {
+      "id": 1,
+      "title": "WELCOME, SHERU BHAI",
+      "buttons": [
+        { "label": "MANSION LIFE", "imageUrl": "", "nextPage": 2 },
+        { "label": "CITY STREETS", "imageUrl": "", "nextPage": 2 }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "THE MANSION",
+      "buttons": [
+        { "label": "POOL SIDE", "imageUrl": "", "nextPage": 3 },
+        { "label": "BIG GARAGE", "imageUrl": "", "nextPage": 3 }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "DREAM GARAGE",
+      "buttons": [
+        { "label": "SPORTS CAR", "imageUrl": "", "nextPage": 4 },
+        { "label": "SUPER BIKE", "imageUrl": "", "nextPage": 4 }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "GAS STATION",
+      "buttons": [
+        { "label": "FILL THE TANK", "imageUrl": "", "nextPage": 5 },
+        { "label": "QUICK STOP", "imageUrl": "", "nextPage": 5 }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "CITY CENTER",
+      "buttons": [
+        { "label": "FOUNTAIN PLAZA", "imageUrl": "", "nextPage": 6 },
+        { "label": "OFFICE TOWERS", "imageUrl": "", "nextPage": 6, "action": "rewarded" }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "SUIT SHOP",
+      "buttons": [
+        { "label": "WHITE SUIT", "imageUrl": "", "nextPage": 7 },
+        { "label": "GOLD SUIT", "imageUrl": "", "nextPage": 7 }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "BODYGUARDS",
+      "buttons": [
+        { "label": "SQUAD UP", "imageUrl": "", "nextPage": 8 },
+        { "label": "FOLLOW ME", "imageUrl": "", "nextPage": 8 }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "DELIVERY JOBS",
+      "buttons": [
+        { "label": "PICK UP", "imageUrl": "", "nextPage": 9 },
+        { "label": "DROP OFF", "imageUrl": "", "nextPage": 9 }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "THE BANK",
+      "buttons": [
+        { "label": "SAVINGS", "imageUrl": "", "nextPage": 10 },
+        { "label": "BIG MONEY", "imageUrl": "", "nextPage": 10 }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "BOSS LIFE",
+      "buttons": [
+        { "label": "HIT THE ROAD", "imageUrl": "", "nextPage": 1 },
+        { "label": "EXPLORE", "imageUrl": "", "nextPage": 1 }
+      ]
+    }
+  ],
+  "AppRedirect": {
+    "status": false,
+    "version": "",
+    "packageName": "",
+    "message": "A new version is available",
+    "redirectURL": ""
+  },
+  "guide": {
+    "title": "HOW TO PLAY",
+    "text": "Welcome to the city, Sheru Bhai!\n\nMove with the left joystick and drag the screen to look around. Tap the fist to punch and JUMP to jump.\n\nWalk up to a car or bike and tap ENTER CAR. Drive with GAS and BRAKE, steer with the arrows and honk with HORN. Keep an eye on the fuel and fill up at the gas station.\n\nOpen the phone to visit the Garage, Shop, Bank, Map and Settings. Collect cash, buy new suits and vehicles, and hire bodyguards to follow you around."
+  }
+}
