@@ -1,0 +1,77 @@
+{
+  "ShowAds": true,
+  "BannerNetwork": "admob",
+  "MrecNetwork": "admob",
+  "InterstitialNetwork": "admob",
+  "InterstitialSPNetwork": "",
+  "RewardNetwork": "admob",
+  "NativeNetwork": "admob",
+  "OpenAdNetwork": "admob",
+  "OpenAdEnabled": true,
+  "BannerEnabled": true,
+  "InterstitialEnabled": true,
+  "InterstitialSPEnabled": false,
+  "RewardedEnabled": true,
+  "NativeEnabled": true,
+  "forceOpenAd": true,
+  "appOpenOnResume": true,
+  "splash": { "appOpenWaitMs": 10000 },
+  "ads": {
+    "interstitial": { "everyClicks": 2, "minSecondsBetween": 35 }
+  },
+  "AdMob": {
+    "AppId": "",
+    "BannerId": "ca-app-pub-3940256099942544/9214589741",
+    "MrecId": "ca-app-pub-3940256099942544/6300978111",
+    "InterstitialId": "ca-app-pub-3940256099942544/1033173712",
+    "InterstitialSPId": "ca-app-pub-3940256099942544/1033173712",
+    "RewardedId": "ca-app-pub-3940256099942544/5224354917",
+    "AppOpenId": "ca-app-pub-3940256099942544/9257395921",
+    "NativeId": "ca-app-pub-3940256099942544/2247696110"
+  },
+  "Appodeal": {
+    "AppKey": "",
+    "BannerEnabled": true,
+    "InterstitialEnabled": true,
+    "RewardedEnabled": true,
+    "NativeEnabled": true
+  },
+  "Unity": { "GameId": "", "BannerId": "", "InterstitialId": "", "InterstitialSPId": "", "RewardedId": "" },
+  "IronSource": { "AppKey": "", "BannerId": "", "MrecId": "", "InterstitialId": "", "InterstitialSPId": "", "RewardedId": "" },
+  "AppLovin": { "SdkKey": "", "BannerId": "", "MrecId": "", "InterstitialId": "", "InterstitialSPId": "", "RewardedId": "", "AppOpenId": "", "NativeId": "" },
+  "Facebook": { "BannerId": "", "MrecId": "", "InterstitialId": "", "InterstitialSPId": "", "RewardedId": "", "NativeId": "" },
+  "Fallback": {},
+  "rewardedForQrSave": true,
+  "remoteAD": {
+    "status": false,
+    "banner": { "imageUrl": "", "clickUrl": "", "height": 60 },
+    "native": { "imageUrl": "", "iconUrl": "", "title": "", "description": "", "cta": "Open", "clickUrl": "" }
+  },
+  "AppRedirect": {
+    "status": false,
+    "version": "",
+    "packageName": "",
+    "message": "We have a new game! Tap Continue to get it.",
+    "redirectURL": ""
+  },
+  "exit": {
+    "title": "Leaving already?",
+    "messages": [
+      "Your world is saved — the next build is waiting.",
+      "The caves are still full of diamonds. Come back soon!",
+      "Night is falling in your world. Ready for one more block?",
+      "Every great castle started with a single block."
+    ]
+  },
+  "qr": {
+    "shareUrl": "",
+    "pages": [
+      {
+        "title": "Rate VoxelForge",
+        "description": "Scan to open VoxelForge on Google Play.",
+        "content": "https://play.google.com/store/apps/details?id=com.aistudio.voxelforge.kqrmtz",
+        "buttonLabel": "Open Google Play"
+      }
+    ]
+  }
+}
