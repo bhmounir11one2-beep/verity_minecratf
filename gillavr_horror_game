@@ -26,12 +26,12 @@
       "appKey": "77edbf9c1bdb952ad6ef27f9e1500762f7c8b88311e99773"
     },
     "admob": {
-  "appId": "ca-app-pub-3940256099942544~3347511713",
+  "appId": "ca-app-pub-8431582746889539~2519454064",
   "appOpenId": "ca-app-pub-8431582746889539/7426627395",
-  "bannerLeftId": "ca-app-pub-3940256099942544/6300978111",
-  "bannerRightId": "ca-app-pub-3940256099942544/6300978111",
-  "interstitialId": "ca-app-pub-3940256099942544/1033173712",
-  "rewardedId": "ca-app-pub-3940256099942544/5224354917"
+  "bannerLeftId": "ca-app-pub-8431582746889539/9094932287",
+  "bannerRightId": "ca-app-pub-8431582746889539/6029785248",
+  "interstitialId": "ca-app-pub-8431582746889539/2282111928",
+  "rewardedId": "ca-app-pub-8431582746889539/7640435726"
 },
     "interstitial": {
       "everyClicks": 2
