@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "niche": "horror",
   "ShowAds": true,
-  "networkAd": "appodeal",
+  "networkAd": "admob",
   "splash": {
     "title": "gilla Horror scary",
     "imageUrl": "https://example.com/assets/splash.png",
@@ -27,7 +27,7 @@
     },
     "admob": {
   "appId": "ca-app-pub-3940256099942544~3347511713",
-  "appOpenId": "ca-app-pub-3940256099942544/9257395921",
+  "appOpenId": "ca-app-pub-8431582746889539/7426627395",
   "bannerLeftId": "ca-app-pub-3940256099942544/6300978111",
   "bannerRightId": "ca-app-pub-3940256099942544/6300978111",
   "interstitialId": "ca-app-pub-3940256099942544/1033173712",
