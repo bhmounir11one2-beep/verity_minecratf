@@ -1,0 +1,101 @@
+{
+  "ShowAds": true,
+  "BannerNetwork": "admob",
+  "MrecNetwork": "admob",
+  "InterstitialNetwork": "admob",
+  "InterstitialSPNetwork": "",
+  "RewardNetwork": "admob",
+  "NativeNetwork": "admob",
+  "OpenAdNetwork": "admob",
+  "OpenAdEnabled": true,
+  "BannerEnabled": true,
+  "InterstitialEnabled": true,
+  "InterstitialSPEnabled": false,
+  "RewardedEnabled": true,
+  "NativeEnabled": true,
+  "forceOpenAd": true,
+  "appOpenOnResume": true,
+  "splash": {
+    "appOpenWaitMs": 10000
+  },
+  "ads": {
+    "interstitial": {
+      "everyClicks": 3,
+      "minSecondsBetween": 35
+    }
+  },
+  "AdMob": {
+    "AppId": "",
+    "BannerId": "",
+    "MrecId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": "",
+    "AppOpenId": "",
+    "NativeId": ""
+  },
+  "Appodeal": {
+    "AppKey": "",
+    "BannerEnabled": true,
+    "InterstitialEnabled": true,
+    "RewardedEnabled": true,
+    "NativeEnabled": true
+  },
+  "Unity": {
+    "GameId": "",
+    "BannerId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": ""
+  },
+  "IronSource": {
+    "AppKey": "",
+    "BannerId": "",
+    "MrecId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": ""
+  },
+  "AppLovin": {
+    "SdkKey": "",
+    "BannerId": "",
+    "MrecId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": "",
+    "AppOpenId": "",
+    "NativeId": ""
+  },
+  "Facebook": {
+    "BannerId": "",
+    "MrecId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": "",
+    "NativeId": ""
+  },
+  "Fallback": {},
+  "remoteAD": {
+    "status": false,
+    "banner": {
+      "imageUrl": "",
+      "clickUrl": "https://play.google.com/store/apps/details?id=com.aistudio.aifacestyles.qvkmzx",
+      "height": 60
+    },
+    "native": {
+      "imageUrl": "",
+      "iconUrl": "",
+      "title": "",
+      "description": "",
+      "cta": "Open",
+      "clickUrl": "https://play.google.com/store/apps/details?id=com.aistudio.aifacestyles.qvkmzx"
+    }
+  },
+  "AppRedirect": {
+    "status": false,
+    "version": "",
+    "packageName": "",
+    "message": "We have a new app! Tap Continue to get it.",
+    "redirectURL": ""
+  }
+}
