@@ -34,7 +34,7 @@
   "rewardedId": "ca-app-pub-8431582746889539/7640435726"
 },
     "interstitial": {
-      "everyClicks": 2
+      "everyClicks": 3
     }
   },
   "pages": [
