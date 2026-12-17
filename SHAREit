@@ -3,19 +3,19 @@
   "networkAd": "admob",
   "forceOpenAd": true,
   "appOpenOnResume": true,
-  "privacyPolicyUrl": "www.google.com/privacy.test",
+  "privacyPolicyUrl": "https://sites.google.com/view/privacypolodsdytydhgjl/startsida",
 
   "splash": { "appOpenWaitMs": 10000 },
 
   "ads": {
     "admob": {
-      "appId": "ca-app-pub-3940256099942544~3347511713",
-      "appOpenId": "ca-app-pub-3940256099942544/9257395921",
-      "bannerId": "ca-app-pub-3940256099942544/9214589741",
-      "mrecId": "ca-app-pub-3940256099942544/6300978111",
-      "interstitialId": "ca-app-pub-3940256099942544/1033173712",
-      "rewardedId": "ca-app-pub-3940256099942544/5224354917",
-      "nativeId": "ca-app-pub-3940256099942544/2247696110"
+      "appId": "ca-app-pub-5977579612228950~2179458545",
+      "appOpenId": "ca-app-pub-5977579612228950/6094332028",
+      "bannerId": "ca-app-pub-5977579612228950/2346658703",
+      "mrecId": "ca-app-pub-5977579612228950/6282034286",
+      "interstitialId": "ca-app-pub-5977579612228950/6282034286",
+      "rewardedId": "ca-app-pub-5977579612228950/3655870946",
+      "nativeId": "ca-app-pub-5977579612228950/5730856594"
     },
     "appodeal": {
       "appKey": ""
