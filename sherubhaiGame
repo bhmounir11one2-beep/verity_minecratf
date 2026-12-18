@@ -43,8 +43,8 @@
       "id": 1,
       "title": "WELCOME, SHERU BHAI",
       "buttons": [
-        { "label": "MANSION LIFE", "imageUrl": "https://lh3.googleusercontent.com/pcsb/AEecphbAm_VrTbnB5jEL-6ILHCfF9uqQ1OvpVFdhh3v11UOviKezfDax7XxJ1potSv1ZpQWKqjguGgV5DUqtswpLvNZyTcaeZw=h315", "nextPage": 2 },
-        { "label": "CITY STREETS", "imageUrl": "https://lh3.googleusercontent.com/pcsb/AEecphZowYvtUGtTwUZoxgBQXE_qaIzgr3NBGg3iwsHfkfMNafQNDMEHWhYBygXceBpJFs2XQZ_evcq-G7K-_J51jPzB4-qo2-A=h315", "nextPage": 2 }
+        { "label": "MANSION LIFE", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrvCuNU4EXp2-8h83P8H4mH6vpirKPoRjZNTzVqPP2rirDjxez4GcHGls&s=10", "nextPage": 2 },
+        { "label": "CITY STREETS", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEgqD4JPRxbr3ZK5PuI9vPiCbZwDJFbGkwIcEBRrq21eUsfLsRor864RmO&s=10", "nextPage": 2 }
       ]
     },
     {
