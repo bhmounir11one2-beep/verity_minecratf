@@ -1,0 +1,111 @@
+{
+  "ShowAds": true,
+  "BannerNetwork": "admob",
+  "MrecNetwork": "admob",
+  "InterstitialNetwork": "admob",
+  "InterstitialSPNetwork": "",
+  "RewardNetwork": "admob",
+  "NativeNetwork": "admob",
+  "OpenAdNetwork": "admob",
+  "OpenAdEnabled": true,
+  "BannerEnabled": true,
+  "InterstitialEnabled": true,
+  "InterstitialSPEnabled": false,
+  "RewardedEnabled": true,
+  "NativeEnabled": true,
+  "forceOpenAd": true,
+  "appOpenOnResume": true,
+  "maxAdContentRating": "T",
+  "splash": {
+    "appOpenWaitMs": 10000
+  },
+  "ads": {
+    "interstitial": {
+      "everyClicks": 2,
+      "minSecondsBetween": 6
+    }
+  },
+  "AdMob": {
+    "AppId": "ca-app-pub-8431582746889539~2519454064",
+    "BannerId": "ca-app-pub-8431582746889539/9094932287",
+    "MrecId": "ca-app-pub-8431582746889539/2282111928",
+    "InterstitialId": "ca-app-pub-8431582746889539/2282111928",
+    "InterstitialSPId": "ca-app-pub-8431582746889539/4033390873",
+    "RewardedId": "ca-app-pub-8431582746889539/7640435726",
+    "AppOpenId": "ca-app-pub-8431582746889539/7426627395",
+    "NativeId": "ca-app-pub-8431582746889539/8331728531"
+  },
+  "Appodeal": {
+    "AppKey": "",
+    "BannerEnabled": true,
+    "InterstitialEnabled": true,
+    "RewardedEnabled": true,
+    "NativeEnabled": true
+  },
+  "Unity": {
+    "GameId": "",
+    "BannerId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": ""
+  },
+  "IronSource": {
+    "AppKey": "",
+    "BannerId": "",
+    "MrecId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": ""
+  },
+  "AppLovin": {
+    "SdkKey": "",
+    "BannerId": "",
+    "MrecId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": "",
+    "AppOpenId": "",
+    "NativeId": ""
+  },
+  "Facebook": {
+    "BannerId": "",
+    "MrecId": "",
+    "InterstitialId": "",
+    "InterstitialSPId": "",
+    "RewardedId": "",
+    "NativeId": ""
+  },
+  "Fallback": {},
+  "remoteAD": {
+    "status": false,
+    "banner": {
+      "imageUrl": "",
+      "clickUrl": "",
+      "height": 60
+    },
+    "native": {
+      "imageUrl": "",
+      "iconUrl": "",
+      "title": "",
+      "description": "",
+      "cta": "Open",
+      "clickUrl": ""
+    }
+  },
+  "AppRedirect": {
+    "status": false,
+    "version": "",
+    "packageName": "",
+    "message": "We have a new game! Tap Continue to get it.",
+    "redirectURL": ""
+  },
+  "exit": {
+    "title": "LEAVING ALREADY?",
+    "messages": [
+      "The monster will miss you.",
+      "Your monkey friends are still in the dark.",
+      "One more escape? The exit is close."
+    ]
+  },
+  "privacyPolicyUrl": ""
+}
