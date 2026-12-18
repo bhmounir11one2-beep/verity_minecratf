@@ -4,14 +4,14 @@
   "ShowAds": true,
   "networkAd": "admob",
   "splash": {
-    "title": "SHERU BHAI",
-    "imageUrl": "",
+    "title": "Anime Legends Pixel Fight",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKoF-TFFFO4iENcUWRGq-tTI7xhauW2caDeRquw5eTK74cYx1LyYFmSLep&s=10",
     "appOpenWaitMs": 8000
   },
   "background": {
     "type": "image",
     "videoUrl": "",
-    "imageUrl": "",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKoF-TFFFO4iENcUWRGq-tTI7xhauW2caDeRquw5eTK74cYx1LyYFmSLep&s=10",
     "loop": true,
     "muted": true
   },
@@ -51,72 +51,72 @@
       "id": 2,
       "title": "THE MANSION",
       "buttons": [
-        { "label": "POOL SIDE", "imageUrl": "https://lh3.googleusercontent.com/pcsb/AEecphbrwmFG77B7r1lKyLofiOsyARJwduolDmHigDFt4CZNXOHwi5NAkiQEDyfE88du0IFz-cfE5Fr7H2pMjUUR0LcKyE81XLS4=h315", "nextPage": 3 },
-        { "label": "BIG GARAGE", "imageUrl": "https://lh3.googleusercontent.com/pcsb/AEecphbF_i039_7-tLdAG5LZso6IPi6E8t4mFLfwSGq4EzQlqO0mXgBlzsnn9g323bKCbiik0Y2h38um8RVWEPN7IT3CNEBv06w=h315", "nextPage": 3 }
+        { "label": "POOL SIDE", "imageUrl": "https://techgamesnews.com/wp-content/uploads/2026/12/anime-pixel-legends-guide.jpg", "nextPage": 3 },
+        { "label": "BIG GARAGE", "imageUrl": "https://topgames.gg/cache/data/image/game/sorcery-fight-anime-arena/anime-pixel-legends-m230x230.webp", "nextPage": 3 }
       ]
     },
     {
       "id": 3,
       "title": "DREAM GARAGE",
       "buttons": [
-        { "label": "SPORTS CAR", "imageUrl": "https://lh3.googleusercontent.com/pcsb/AEecphYvFVWJmiX25yHufHT2BMMLpGjcFx7PrWNM37f4xWV7FGbZ2F7EtUROkSOEEP0Ov0tWiQjQPMwIPOebDIvYU6_AxCm5jX4=h315", "nextPage": 9 },
-        { "label": "SUPER BIKE", "imageUrl": "https://lh3.googleusercontent.com/pcsb/AEecphZ_F5Ed3BYHmHf-ASeQKz_VWmXnezlaoeeeRXUAKW3o_NYQtFlk-EoMS5mbSD0shnN49CGv6HgB8-jY5T-s2Ce9AKe7zg=h315", "nextPage": 9 }
+        { "label": "SPORTS CAR", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCBL8SgY2A-yKqY15jKGj8bu560nlhUJ31LSrJ5hpLUQ&s", "nextPage": 9 },
+        { "label": "SUPER BIKE", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRES6h3jb1tQvpMCrE7fAAqrCcaxQtcf9XXjfn1vSroXA&s=10", "nextPage": 9 }
       ]
     },
     {
       "id": 4,
       "title": "GAS STATION",
       "buttons": [
-        { "label": "FILL THE TANK", "imageUrl": "", "nextPage": 5 },
-        { "label": "QUICK STOP", "imageUrl": "", "nextPage": 5 }
+        { "label": "FILL THE TANK", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQEU1aptuk-kj4qKVSibs8THeCHw-zcVSntR1MggBStA&s", "nextPage": 5 },
+        { "label": "QUICK STOP", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo8Ad4tVnK2Gx3p9HhkImieuoNgVnIdwHQE25Y8-lQRg&s=10", "nextPage": 5 }
       ]
     },
     {
       "id": 5,
       "title": "CITY CENTER",
       "buttons": [
-        { "label": "FOUNTAIN PLAZA", "imageUrl": "", "nextPage": 6 },
-        { "label": "OFFICE TOWERS", "imageUrl": "", "nextPage": 6, "action": "rewarded" }
+        { "label": "FOUNTAIN PLAZA", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBwXPGg9Z8rC6qg1g_VEuNwsa5OuDxwTEIVyIz0xgoFQ&s=10", "nextPage": 6 },
+        { "label": "OFFICE TOWERS", "imageUrl": "https://techgamesnews.com/wp-content/uploads/2026/12/anime-pixel-legends-guide.jpg", "nextPage": 6, "action": "rewarded" }
       ]
     },
     {
       "id": 6,
       "title": "SUIT SHOP",
       "buttons": [
-        { "label": "WHITE SUIT", "imageUrl": "", "nextPage": 7 },
-        { "label": "GOLD SUIT", "imageUrl": "", "nextPage": 7 }
+        { "label": "WHITE SUIT", "imageUrl": "https://topgames.gg/cache/data/image/game/sorcery-fight-anime-arena/anime-pixel-legends-m230x230.webp", "nextPage": 7 },
+        { "label": "GOLD SUIT", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_vDDUzok8liQ-lZdMQipHwkcUAx4nHAFa6Blpl2eLJ5rkn1JxPEeTlabx&s=10", "nextPage": 7 }
       ]
     },
     {
       "id": 7,
       "title": "BODYGUARDS",
       "buttons": [
-        { "label": "SQUAD UP", "imageUrl": "", "nextPage": 8 },
-        { "label": "FOLLOW ME", "imageUrl": "", "nextPage": 8 }
+        { "label": "SQUAD UP", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKoF-TFFFO4iENcUWRGq-tTI7xhauW2caDeRquw5eTK74cYx1LyYFmSLep&s=10", "nextPage": 8 },
+        { "label": "FOLLOW ME", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvnbDNpjJYiyENizpuFeth0D1dewwc1lER7et6hvaqmkk1Ic0kEWtclVrk&s=10", "nextPage": 8 }
       ]
     },
     {
       "id": 8,
       "title": "DELIVERY JOBS",
       "buttons": [
-        { "label": "PICK UP", "imageUrl": "", "nextPage": 9 },
-        { "label": "DROP OFF", "imageUrl": "", "nextPage": 9 }
+        { "label": "PICK UP", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc_ma__HZa46hWkj1RmpZENCqz0u9xvBCrucz1IHmWHA&s=10", "nextPage": 9 },
+        { "label": "DROP OFF", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrvCuNU4EXp2-8h83P8H4mH6vpirKPoRjZNTzVqPP2rirDjxez4GcHGls&s=10", "nextPage": 9 }
       ]
     },
     {
       "id": 9,
       "title": "THE BANK",
       "buttons": [
-        { "label": "SAVINGS", "imageUrl": "", "nextPage": 10 },
-        { "label": "BIG MONEY", "imageUrl": "", "nextPage": 10 }
+        { "label": "SAVINGS", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS40mVKryaGIcRTVQ07FLA7b-8rwMSZeQoX9PzjhDs6D-0m2Q26p0jYE-9c&s=10", "nextPage": 10 },
+        { "label": "BIG MONEY", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPlhyl0e05V0Xx5jkMXqJRxLM5mf4baChMCSbA3Rx9xBQBNulVTImNETMR&s=10", "nextPage": 10 }
       ]
     },
     {
       "id": 10,
       "title": "BOSS LIFE",
       "buttons": [
-        { "label": "HIT THE ROAD", "imageUrl": "https://lh3.googleusercontent.com/f7bkjv9sMSL_0prYbSmnb5hJnK_K-AIAwS--qj-L6yxsJOaP0aMPOwa7gsEoJPGGgZcKLLX5n3BoOJoaxK4Yvg=h315", "nextPage": 1 },
-        { "label": "EXPLORE", "imageUrl": "https://lh3.googleusercontent.com/J8wZ3TIKhCFgYRyDTHGVjqGi-ZMDFJLk-xPaCO1D_Q42yGkHZ6alYphNi0NpF6aC8pKO05fvodfAbsd4NJUztw=h315", "nextPage": 1 }
+        { "label": "HIT THE ROAD", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_vDDUzok8liQ-lZdMQipHwkcUAx4nHAFa6Blpl2eLJ5rkn1JxPEeTlabx&s=10", "nextPage": 1 },
+        { "label": "EXPLORE", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS40mVKryaGIcRTVQ07FLA7b-8rwMSZeQoX9PzjhDs6D-0m2Q26p0jYE-9c&s=10", "nextPage": 1 }
       ]
     }
   ],
