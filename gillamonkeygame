@@ -21,16 +21,16 @@
   },
   "ads": {
     "interstitial": {
-      "everyClicks": 1,
+      "everyClicks": 2,
       "minSecondsBetween": 20
     }
   },
   "AdMob": {
     "AppId": "ca-app-pub-8431582746889539~2519454064",
     "BannerId": "ca-app-pub-8431582746889539/9094932287",
-    "MrecId": "ca-app-pub-8431582746889539/2282111928",
+    "MrecId": "",
     "InterstitialId": "ca-app-pub-8431582746889539/2282111928",
-    "InterstitialSPId": "ca-app-pub-8431582746889539/4033390873",
+    "InterstitialSPId": "",
     "RewardedId": "ca-app-pub-8431582746889539/7640435726",
     "AppOpenId": "ca-app-pub-8431582746889539/7426627395",
     "NativeId": "ca-app-pub-8431582746889539/8331728531"
