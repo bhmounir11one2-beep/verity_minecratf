@@ -21,8 +21,8 @@
   },
   "ads": {
     "interstitial": {
-      "everyClicks": 2,
-      "minSecondsBetween": 6
+      "everyClicks": 1,
+      "minSecondsBetween": 20
     }
   },
   "AdMob": {
