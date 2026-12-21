@@ -20,14 +20,14 @@
     "interstitial": { "everyClicks": 2, "minSecondsBetween": 35 }
   },
   "AdMob": {
-    "AppId": "",
-    "BannerId": "ca-app-pub-3940256099942544/9214589741",
-    "MrecId": "ca-app-pub-3940256099942544/6300978111",
-    "InterstitialId": "ca-app-pub-3940256099942544/1033173712",
-    "InterstitialSPId": "ca-app-pub-3940256099942544/1033173712",
-    "RewardedId": "ca-app-pub-3940256099942544/5224354917",
-    "AppOpenId": "ca-app-pub-3940256099942544/9257395921",
-    "NativeId": "ca-app-pub-3940256099942544/2247696110"
+    "AppId": "ca-app-pub-8431582746889539~9456613103",
+    "BannerId": "ca-app-pub-8431582746889539/5110275611",
+    "MrecId": "",
+    "InterstitialId": "ca-app-pub-8431582746889539/6022389260",
+    "InterstitialSPId": "ca-app-pub-8431582746889539/6022389260",
+    "RewardedId": "ca-app-pub-8431582746889539/2484112271",
+    "AppOpenId": "ca-app-pub-8431582746889539/9770062584",
+    "NativeId": "ca-app-pub-8431582746889539/4587531439"
   },
   "Appodeal": {
     "AppKey": "",
