@@ -15,8 +15,8 @@
   "NativeEnabled": true,
   "forceOpenAd": true,
   "appOpenOnResume": true,
-  "rewardedForQrSave": true,
-  "rewardedForDownload": true,
+  "rewardedForQrSave": false,
+  "rewardedForDownload": false,
   "splash": {
     "appOpenWaitMs": 10000
   },
