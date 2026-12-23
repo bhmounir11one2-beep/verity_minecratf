@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "niche": "horror",
+  "niche": "anime fight",
   "ShowAds": true,
   "networkAd": "admob",
   "splash": {
-    "title": "Anime Fight pixel Legends",
+    "title": "Anime fight Legends pixel",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbHy1KPP0r7hhIV1hSJafzn40fKLk5uPVULFIfhq3V2Q&s=10",
     "appOpenWaitMs": 10000
   },
@@ -40,82 +40,162 @@
   "pages": [
     {
       "id": 1,
-      "title": "type of war",
+      "title": "CHOOSE YOUR HERO",
       "buttons": [
-        { "label": "CURE MACHINE", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfV7NC5ZyMP4Zm08Qzj-5-rJrkc1-O4X6ZumZrjwdFGg&s=10", "nextPage": 2 },
-        { "label": "MIDNIGHT", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFkBr0q8VQT9mO5mq4p0NexPXDR5OJ3Ms86VNZcYlTIw&s", "nextPage": 2 }
+        {
+          "label": "CRIMSON BLADE",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfV7NC5ZyMP4Zm08Qzj-5-rJrkc1-O4X6ZumZrjwdFGg&s=10",
+          "nextPage": 2
+        },
+        {
+          "label": "GOLDEN SUN",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFkBr0q8VQT9mO5mq4p0NexPXDR5OJ3Ms86VNZcYlTIw&s",
+          "nextPage": 2
+        }
       ]
     },
     {
       "id": 2,
-      "title": "CRAZY LAB",
+      "title": "PICK YOUR POWER",
       "buttons": [
-        { "label": "EXPERIMENT", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvNO-un0szHT8tkILkn3wSIMoEDsP4u5TnXnEhw6BtBA&s=10", "nextPage": 3 },
-        { "label": "SECRET LAB", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHM29mVxIWLjnYuLN3OyIqnwAUqVXau42PKQousaX0ZQ&s=10", "nextPage": 3 }
+        {
+          "label": "FIRE",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvNO-un0szHT8tkILkn3wSIMoEDsP4u5TnXnEhw6BtBA&s=10",
+          "nextPage": 3
+        },
+        {
+          "label": "THUNDER",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHM29mVxIWLjnYuLN3OyIqnwAUqVXau42PKQousaX0ZQ&s=10",
+          "nextPage": 3
+        }
       ]
     },
     {
       "id": 3,
-      "title": "DARK FACTORY",
+      "title": "TRAINING DOJO",
       "buttons": [
-        { "label": "FACTORY", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYpVfHDodKq-0S_pSqbfLc7oLjZ8_-NBamK5Sp_OiCxQ&s=10", "nextPage": 4 },
-        { "label": "CONTROL ROOM", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvKfv7yMxfn-Hcz_8dK606RXX2OqgjRU2hnNXe8K9CPg&s", "nextPage": 4 }
+        {
+          "label": "SWORD",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYpVfHDodKq-0S_pSqbfLc7oLjZ8_-NBamK5Sp_OiCxQ&s=10",
+          "nextPage": 4
+        },
+        {
+          "label": "MAGIC",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvKfv7yMxfn-Hcz_8dK606RXX2OqgjRU2hnNXe8K9CPg&s",
+          "nextPage": 4
+        }
       ]
     },
     {
       "id": 4,
-      "title": "MONSTER ROOM",
+      "title": "BUILD YOUR TEAM",
       "buttons": [
-        { "label": "MONSTER", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpkj6KFIwwY0n8Z-HMkHe-89u2ZwxoKP5LV8T_HI5S2A&s", "nextPage": 5 },
-        { "label": "ESCAPE", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbHy1KPP0r7hhIV1hSJafzn40fKLk5uPVULFIfhq3V2Q&s=10", "nextPage": 5 }
+        {
+          "label": "ATTACK TEAM",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpkj6KFIwwY0n8Z-HMkHe-89u2ZwxoKP5LV8T_HI5S2A&s",
+          "nextPage": 5
+        },
+        {
+          "label": "DEFENSE TEAM",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbHy1KPP0r7hhIV1hSJafzn40fKLk5uPVULFIfhq3V2Q&s=10",
+          "nextPage": 5
+        }
       ]
     },
     {
       "id": 5,
-      "title": "SECRET TUNNEL",
+      "title": "BAMBOO FOREST",
       "buttons": [
-        { "label": "TUNNEL A", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSWFHG2nhBMWMA3e9qN5j155Faf-PjL3lXZW2tD3kOKQ&s=10", "nextPage": 6 },
-        { "label": "TUNNEL B", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk1qbcbD1MtPYCwWL_aKW0nfyT091YJ42Z8fme9m9jxA&s=10", "nextPage": 6}
+        {
+          "label": "LEFT PATH",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSWFHG2nhBMWMA3e9qN5j155Faf-PjL3lXZW2tD3kOKQ&s=10",
+          "nextPage": 6
+        },
+        {
+          "label": "RIGHT PATH",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk1qbcbD1MtPYCwWL_aKW0nfyT091YJ42Z8fme9m9jxA&s=10",
+          "nextPage": 6
+        }
       ]
     },
     {
       "id": 6,
-      "title": "HAUNTED HALL",
+      "title": "MOONLIGHT SHRINE",
       "buttons": [
-        { "label": "HAUNTED ROOM", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREoMT7_iI2ancYed557HEs6S4xTcBUheWdmM0EACZTyQ&s", "nextPage": 7 },
-        { "label": "DARK HALL", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRUi7bLc7iScdSjrvTBs4P_Z2r0WbXZe-9eu8WO469mw&s=10", "nextPage": 7 }
+        {
+          "label": "PRAY",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREoMT7_iI2ancYed557HEs6S4xTcBUheWdmM0EACZTyQ&s",
+          "nextPage": 7
+        },
+        {
+          "label": "EXPLORE",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRUi7bLc7iScdSjrvTBs4P_Z2r0WbXZe-9eu8WO469mw&s=10",
+          "nextPage": 7
+        }
       ]
     },
     {
       "id": 7,
-      "title": "ESCAPE ZONE",
+      "title": "SECRET SKILL",
       "buttons": [
-        { "label": "RUN", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSptegv8ZwZXuH7esYSSwSElV0162Gfu6VSZpiNIt8hsQ&s=10", "nextPage": 8 },
-        { "label": "HIDE", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Ynqj9TcliaYBBAfkjEgcTQB2sZkE2zDGAogxVJ2ehQ&s=10", "nextPage": 8 }
+        {
+          "label": "CRIMSON MOON",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSptegv8ZwZXuH7esYSSwSElV0162Gfu6VSZpiNIt8hsQ&s=10",
+          "nextPage": 8
+        },
+        {
+          "label": "SUN BURST",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Ynqj9TcliaYBBAfkjEgcTQB2sZkE2zDGAogxVJ2ehQ&s=10",
+          "nextPage": 8
+        }
       ]
     },
     {
       "id": 8,
-      "title": "DANGER ROOM",
+      "title": "ENEMY SPOTTED",
       "buttons": [
-        { "label": "DANGER ZONE", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmaNO_Ykab22JeAMZtFrk34VLFsgMf42wWFoZPjR_ufQ&s=10", "nextPage": 9 },
-        { "label": "SAFE ROOM", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfV7NC5ZyMP4Zm08Qzj-5-rJrkc1-O4X6ZumZrjwdFGg&s=10", "nextPage": 9 }
+        {
+          "label": "FIGHT",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmaNO_Ykab22JeAMZtFrk34VLFsgMf42wWFoZPjR_ufQ&s=10",
+          "nextPage": 9
+        },
+        {
+          "label": "SNEAK",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfV7NC5ZyMP4Zm08Qzj-5-rJrkc1-O4X6ZumZrjwdFGg&s=10",
+          "nextPage": 9
+        }
       ]
     },
     {
       "id": 9,
-      "title": "AFTER HOURS",
+      "title": "LAST PREPARATION",
       "buttons": [
-        { "label": "NIGHT WATCH", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFkBr0q8VQT9mO5mq4p0NexPXDR5OJ3Ms86VNZcYlTIw&s", "nextPage": 10 },
-        { "label": "LAST SHIFT", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4L4AmE1tx_xjcQAc7gbXJjQ2vqAkbr3SGO_Ai0aVBdA&s=10", "nextPage": 10 }
+        {
+          "label": "HEAL",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFkBr0q8VQT9mO5mq4p0NexPXDR5OJ3Ms86VNZcYlTIw&s",
+          "nextPage": 10
+        },
+        {
+          "label": "POWER UP",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4L4AmE1tx_xjcQAc7gbXJjQ2vqAkbr3SGO_Ai0aVBdA&s=10",
+          "nextPage": 10
+        }
       ]
     },
     {
       "id": 10,
-      "title": "LAST ROUND",
+      "title": "BOSS GATE",
       "buttons": [
-        { "label": "FINAL DOOR", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbHy1KPP0r7hhIV1hSJafzn40fKLk5uPVULFIfhq3V2Q&s=10", "nextPage": 1 },
-        { "label": "EXIT HALL", "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR62sVSysuuhzgUGI5uNuMkHWHN8Y2LB8QFqmHGvHi6tQ&s=10", "nextPage": 1 }
+        {
+          "label": "ENTER",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbHy1KPP0r7hhIV1hSJafzn40fKLk5uPVULFIfhq3V2Q&s=10",
+          "nextPage": 1
+        },
+        {
+          "label": "I AM READY",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR62sVSysuuhzgUGI5uNuMkHWHN8Y2LB8QFqmHGvHi6tQ&s=10",
+          "nextPage": 1
+        }
       ]
     }
   ],
@@ -127,7 +207,7 @@
     "redirectURL": "https://www.google.com"
   },
   "guide": {
-    "title": "COMING SOON LEVELS",
-    "text": "Welcome to the night shift!\n\nTap a picture to move to the next room.\n\nTip: the ketchup never lies."
+    "title": "HOW TO PLAY",
+    "text": "Defeat the Oni Lord with your team of pixel heroes!\n\nTap the arena to attack. When a hero card glows, tap it to use the skill.\n\nWhen you see DANGER!, use a skill to break the big attack. AUTO fights for you and X2 makes it faster."
   }
 }
