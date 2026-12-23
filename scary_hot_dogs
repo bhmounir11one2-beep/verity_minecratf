@@ -34,7 +34,7 @@
       "rewardedId": "ca-app-pub-5977579612228950/2332240475"
     },
     "interstitial": {
-      "everyClicks": 3
+      "everyClicks": 2
     }
   },
   "pages": [
@@ -76,12 +76,12 @@
       "buttons": [
         {
           "label": "SWORD",
-          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYpVfHDodKq-0S_pSqbfLc7oLjZ8_-NBamK5Sp_OiCxQ&s=10",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0533/0036/3434/files/Anime_Pixel_Legends_summoning_banner_for_new_heroes.png?v=1796880076",
           "nextPage": 4
         },
         {
           "label": "MAGIC",
-          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvKfv7yMxfn-Hcz_8dK606RXX2OqgjRU2hnNXe8K9CPg&s",
+          "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaLat_Ta0oerjIX51E9RVbeN_bJGHud0i_ksZpiBjuQMj_kFzB7hAsiB4&s=10",
           "nextPage": 4
         }
       ]
