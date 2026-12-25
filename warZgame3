@@ -32,14 +32,14 @@
     }
   },
   "AdMob": {
-    "AppId": "ca-app-pub-3940256099942544~3347511713",
-    "BannerId": "ca-app-pub-3940256099942544/9214589741",
-    "MrecId": "ca-app-pub-3940256099942544/6300978111",
-    "InterstitialId": "ca-app-pub-3940256099942544/1033173712",
-    "InterstitialSPId": "ca-app-pub-3940256099942544/1033173712",
-    "RewardedId": "ca-app-pub-3940256099942544/5224354917",
-    "AppOpenId": "ca-app-pub-3940256099942544/9257395921",
-    "NativeId": "ca-app-pub-3940256099942544/2247696110"
+    "AppId": "ca-app-pub-8431582746889539~7735002165",
+    "BannerId": "ca-app-pub-8431582746889539/8599966048",
+    "MrecId": "ca-app-pub-8431582746889539/5486717547",
+    "InterstitialId": "ca-app-pub-8431582746889539/5486717547",
+    "InterstitialSPId": "ca-app-pub-8431582746889539/5486717547",
+    "RewardedId": "ca-app-pub-8431582746889539/5664324284",
+    "AppOpenId": "ca-app-pub-8431582746889539/7444309811",
+    "NativeId": "ca-app-pub-8431582746889539/4047990281"
   },
   "Appodeal": { "AppKey": "", "BannerEnabled": true, "InterstitialEnabled": true, "RewardedEnabled": true, "NativeEnabled": true },
   "Unity": { "GameId": "", "BannerId": "", "InterstitialId": "", "InterstitialSPId": "", "RewardedId": "" },
